@@ -97,10 +97,11 @@ The author chose the mods, made the design decisions and tests the pack in game.
 
 ## Credits
 
-Voltkit stands on the work of the authors of every mod in the [mod list](editions/standard/mods.txt). The download contains three mods; the launcher gets all the others from CurseForge:
+Voltkit stands on the work of the authors of every mod in the [mod list](editions/standard/mods.txt). The download contains four mods; the launcher gets all the others from CurseForge:
 
 - Voltkit Core, made for this pack
 - [IndustrialCraft 2 Refactored (Rebranded) 1.4.1](https://github.com/Lerrche/IC2-Refactored-Rebranded/releases/tag/v1.4.1_(v8.1)) by Lerrche and contributors, AGPL-3.0, unmodified; the source code is on the linked page
 - [RoadWeaver 2.3.2](https://modrinth.com/mod/roadweaver) by shiroha, MIT License, unmodified
+- [Zoomify++ 1.5.0](https://github.com/PatchedPixel/Zoomify-plus-plus), a fork of Zoomify by isXander, LGPL-3.0, unmodified; the source code is on the linked page
 
 Voltkit is an independent project. It is not affiliated with Mojang, Technic, the Tekkit packs, the IC2 Dev Team or any of the mod teams.

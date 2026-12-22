@@ -22,6 +22,7 @@ BUNDLED = {
     "voltkit-core-": "the pack's own mod",
     "ic2-neoforge-": "AGPL-3.0, no longer listed on CurseForge",
     "roadweaver-neoforge-": "MIT, this version is not on CurseForge",
+    "zoomify-neoforge-": "LGPL-3.0, CurseForge doesn't let launchers download it (Prism asked for a manual download)",
 }
 # mods installed from Modrinth, so ATLauncher doesn't know their CurseForge file: jar -> (project ID, file ID)
 CURSEFORGE_IDS = {
