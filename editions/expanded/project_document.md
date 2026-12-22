@@ -1,171 +1,173 @@
 # Voltkit Expanded – Project Brief & Mod Selection
 
-**Verze podkladu:** 2. prosince 2026  
+**Brief version:** 2 December 2026  
 **Minecraft:** 1.21.1  
-**Modloader:** NeoForge 21.1.268  
+**Mod loader:** NeoForge 21.1.268  
 **Java:** 21  
-**Výchozí edice:** Voltkit Standard  
-**Cíl:** Navrhnout a dokončit Voltkit Expanded jako technologicky zaměřenou, obsahově bohatší edici Voltkit.
+**Base edition:** Voltkit Standard  
+**Goal:** Design and finish Voltkit Expanded as a technology-focused edition of Voltkit with richer content.
+
+> This is the original planning brief. Some plans changed during development; the mods that are really in the pack are listed in `mods.txt`.
 
 ---
 
-# 1. Cíl projektu
+# 1. Project goal
 
-Voltkit je moderní duchovní nástupce Tekkit Classic a Tekkit Legends.
+Voltkit is a modern spiritual successor to Tekkit Classic and Tekkit Legends.
 
-Nejde o pokus vytvořit úplně nový technologický modpack ani o sjednocení všech modů do jednoho univerzálního systému. Hlavním cílem je zachovat identitu, mechaniky a charakter jednotlivých modů a zároveň je rozumně propojit.
+It is not an attempt to create an entirely new technology modpack or to merge all mods into one universal system. The main goal is to keep the identity, mechanics and character of each mod and to connect them sensibly.
 
-Voltkit Expanded rozšiřuje Standard především o:
+Voltkit Expanded extends Standard mainly with:
 
-- pokročilejší průmyslové technologie;
-- další výrobní a chemické procesy;
-- širší možnosti automatizace;
-- různé druhy dopravy;
-- rozsáhlejší svět, průzkum a nové dimenze;
-- další možnosti stavění a dekorace;
-- rozšířený systém zemědělství a vaření.
+- more advanced industrial technology;
+- more manufacturing and chemical processes;
+- wider automation options;
+- different kinds of transport;
+- a larger world, exploration and new dimensions;
+- more building and decoration options;
+- a richer farming and cooking system.
 
-Technologie zůstávají hlavním zaměřením edice. Ostatní obsah je doplňuje, nikoliv nahrazuje.
+Technology remains the main focus of the edition. Other content complements it and does not replace it.
 
-## Základní filozofie
+## Core philosophy
 
-1. Zachovávat původní mechaniky a recepty jednotlivých modů.
-2. Propojovat mody tam, kde to dává technický a herní smysl.
-3. Neodstraňovat funkčně podobné mody pouze proto, že mají částečně překrývající se funkce.
-4. Nezavádět umělou progresi, která nutí hráče používat konkrétní mod v konkrétním pořadí.
-5. Nesjednocovat systémy, které mají mít vlastní identitu.
-6. Sjednocovat skutečně ekvivalentní materiály a suroviny.
-7. Upřednostňovat nativní integrace a konfigurace před vlastními zásahy.
-8. Neprovádět plošné změny receptů a balancování bez konkrétního důvodu.
-9. Zachovat možnost hrát různými způsoby a kombinovat technologie podle vlastních preferencí.
+1. Keep the original mechanics and recipes of each mod.
+2. Connect mods where it makes technical and gameplay sense.
+3. Do not remove similar mods only because their functions partly overlap.
+4. Do not introduce artificial progression that forces players to use a certain mod in a certain order.
+5. Do not unify systems that are meant to have their own identity.
+6. Unify materials and resources that are truly equivalent.
+7. Prefer native integrations and configuration over custom changes.
+8. Do not make sweeping recipe and balance changes without a specific reason.
+9. Keep the option to play in different ways and to combine technologies by personal preference.
 
 ---
 
-# 2. Seznam modů přidaných oproti Standard
+# 2. Mods added on top of Standard
 
-Následující seznam obsahuje plánované rozšíření. Mody, které jsou již součástí Standardu, zde nejsou uvedeny.
+The following list contains the planned additions. Mods that are already in Standard are not listed here.
 
-## 2.1 Technologie a průmysl
+## 2.1 Technology and industry
 
 | Mod | Role |
 |---|---|
-| Immersive Engineering | Fyzická průmyslová výroba, multiblocky, dopravníky, energetika a zpracování surovin |
-| PneumaticCraft: Repressurized | Pneumatická technologie, tlakové stroje, chemické procesy a automatizace |
-| Industrial Foregoing | Automatizované průmyslové procesy, farmy, výroba a těžba |
-| Mekanism Additions | Rozšíření obsahu Mekanismu |
-| Mekanism: Elements | Další materiály, technologie a výrobní možnosti Mekanismu |
+| Immersive Engineering | Physical industrial production, multiblocks, conveyors, power and resource processing |
+| PneumaticCraft: Repressurized | Pneumatic technology, pressure machines, chemical processes and automation |
+| Industrial Foregoing | Automated industrial processes, farms, production and mining |
+| Mekanism Additions | More Mekanism content |
+| Mekanism: Elements | More Mekanism materials, technology and production options |
 
-Mekanism a Mekanism Generators jsou již ve Standardu. Mekanism Tools jsou také součástí Standardu.
+Mekanism and Mekanism Generators are already in Standard. Mekanism Tools are also part of Standard.
 
-Extreme Reactors jsou rovněž již ve Standardu, takže nejde o nový přírůstek Expanded.
+Extreme Reactors are in Standard too, so they are not a new addition in Expanded.
 
-## 2.2 Doprava
+## 2.2 Transport
 
-| Mod | Role | Stav |
+| Mod | Role | Status |
 |---|---|---|
-| Automobility | Pozemní vozidla a jejich výroba | Preferovaná volba |
-| Small Ships | Lodě a vodní doprava | Kandidát k ověření |
-| Immersive Aircraft | Vanilla styl letadel a vzducholodí | Plánovaný, nutné testování |
-| Ad Astra | Základní vesmírná doprava a průzkum | Vybraný, ale pouze jako vedlejší obsah |
+| Automobility | Land vehicles and their production | Preferred choice |
+| Small Ships | Ships and water transport | Candidate, to be verified |
+| Immersive Aircraft | Vanilla-style planes and airships | Planned, needs testing |
+| Ad Astra | Basic space travel and exploration | Selected, but only as side content |
 
 ### Automobility
 
-Automobility preferujeme před Nav's Motors.
+We prefer Automobility over Nav's Motors.
 
-Chceme zachovat původní Auto Mechanic Table a Automobile Assembler. Recepty lze případně upravit tak, aby využívaly komponenty a materiály z ostatních technologických modů.
+We want to keep the original Auto Mechanic Table and Automobile Assembler. Recipes may be adjusted to use components and materials from the other technology mods.
 
-Základní vozidla by měla být dostupná relativně brzy, pokročilejší motory a vylepšení mohou vyžadovat složitější komponenty.
+Basic vehicles should be available fairly early. More advanced engines and upgrades may need more complex components.
 
-Vanilla Vehicles addon zatím není vhodné považovat za stabilní základ.
+The Vanilla Vehicles addon should not be considered a stable base yet.
 
 ### Immersive Aircraft
 
-Cílem je jednoduchá vanilla stylizace dopravy vzduchem: například dvojplošníky a vzducholodě. Nechceme realistický letecký simulátor.
+The goal is simple, vanilla-styled air transport such as biplanes and airships. We do not want a realistic flight simulator.
 
 ### Ad Astra
 
-Ad Astra má v Expanded představovat pouze menší doplňkovou možnost.
+In Expanded, Ad Astra is meant to be only a smaller extra.
 
-Plnohodnotný vesmírný obsah, rozsáhlá planetární progrese, pokročilé rakety a další vesmírné technologie mají být vyhrazeny pro případnou budoucí samostatnou edici Voltkit Space.
+Full space content, extensive planetary progression, advanced rockets and other space technology are reserved for a possible separate edition in the future, Voltkit Space.
 
-Ad Astra: Planets proto do Expanded nyní nezařazujeme.
+Ad Astra: Planets is therefore not included in Expanded for now.
 
-Ad Astra: Giselle Addon je kandidát k ověření, zejména kvůli kompatibilitě s Mekanismem a PneumaticCraftem, kyslíkovým vybavením a automatizací NASA Workbench.
+Ad Astra: Giselle Addon is a candidate to be verified, mainly for its compatibility with Mekanism and PneumaticCraft, oxygen equipment and automation of the NASA Workbench.
 
-### Vyloučené nebo odložené dopravní mody
+### Excluded or postponed transport mods
 
-- Nav's Motors – nebyl vybrán.
-- Little Logistics – nyní nezařazovat; jeho funkce se překrývají s Railcraftem, BuildCraftem a Logistics: Automation.
-- Little Logistics lze případně znovu zvážit jako budoucí experiment.
+- Nav's Motors – not selected.
+- Little Logistics – not included now; its functions overlap with Railcraft, BuildCraft and Logistics: Automation.
+- Little Logistics may be reconsidered later as an experiment.
 
-Railcraft Reborn je již ve Standardu.
+Railcraft Reborn is already in Standard.
 
-## 2.3 Svět, biomy a dimenze
-
-| Mod | Role |
-|---|---|
-| Terralith | Rozšíření generování Overworldu |
-| Tectonic | Úprava terénu a geografické struktury světa |
-| Incendium | Rozšíření Netheru |
-| BetterEnd: New Dawn | Rozšíření Endu |
-| Tropicraft | Tropická dimenze a její obsah |
-
-Terralith a Tectonic chceme používat společně, pokud se potvrdí jejich kompatibilita.
-
-Incendium bude v Expanded nahrazovat Amplified Nether, který je použit ve Standardu.
-
-BetterEnd: New Dawn rozšíří End oproti vanilla generování.
-
-Tropicraft přidá samostatnou tropickou dimenzi.
-
-## 2.4 Struktury a průzkum
+## 2.3 World, biomes and dimensions
 
 | Mod | Role |
 |---|---|
-| YUNG's Better Dungeons | Rozšíření dungeonů |
-| YUNG's Better Mineshafts | Rozšíření důlních struktur |
-| YUNG's Better Strongholds | Rozšíření strongholdů |
-| YUNG's Extras | Další struktury a úpravy generování |
-| Towns and Towers | Vesnice a další struktury |
-| WilderNature | Rozšíření přírodního obsahu |
+| Terralith | Extended Overworld generation |
+| Tectonic | Terrain changes and large-scale geography |
+| Incendium | Extended Nether |
+| BetterEnd: New Dawn | Extended End |
+| Tropicraft | A tropical dimension and its content |
 
-Repurposed Structures a Naturalist jsou již ve Standardu.
+We want to use Terralith and Tectonic together if their compatibility is confirmed.
 
-### Pomocné nástroje pro průzkum
+In Expanded, Incendium replaces Amplified Nether, which is used in Standard.
+
+BetterEnd: New Dawn extends the End beyond vanilla generation.
+
+Tropicraft adds a separate tropical dimension.
+
+## 2.4 Structures and exploration
+
+| Mod | Role |
+|---|---|
+| YUNG's Better Dungeons | Extended dungeons |
+| YUNG's Better Mineshafts | Extended mineshafts |
+| YUNG's Better Strongholds | Extended strongholds |
+| YUNG's Extras | More structures and generation changes |
+| Towns and Towers | Villages and other structures |
+| WilderNature | More nature content |
+
+Repurposed Structures and Naturalist are already in Standard.
+
+### Exploration helpers
 
 - Nature's Compass
 - Explorer's Compass
 
-Tyto nástroje jsou plánované pro Expanded a Expert.
+These tools are planned for Expanded and Expert.
 
-## 2.5 Jídlo a zemědělství
-
-| Mod | Role |
-|---|---|
-| Let's Do: Farm & Charm | Rozšíření zemědělství a vaření |
-| Let's Do: Bakery | Pečení a další potravinářský obsah |
-| End's Delight | Potravinářský obsah spojený s Endem |
-
-Farmer's Delight je již součástí Standardu.
-
-Vanilla jídlo musí zůstat plně použitelné. Nové potravinářské mody nemají automaticky znehodnotit původní jídla.
-
-## 2.6 Stavění a dekorace
+## 2.5 Food and farming
 
 | Mod | Role |
 |---|---|
-| IndustrialDeco | Průmyslová dekorace |
-| Engineer's Decor & Controls Reforged | Průmyslové dekorace a ovládací prvky |
+| Let's Do: Farm & Charm | More farming and cooking |
+| Let's Do: Bakery | Baking and other food content |
+| End's Delight | Food content connected with the End |
 
-Expanded má rozšířit možnosti industriálního stavění, nikoliv změnit celkový vizuální styl hry.
+Farmer's Delight is already in Standard.
+
+Vanilla food must stay fully usable. New food mods must not automatically make the original food worthless.
+
+## 2.6 Building and decoration
+
+| Mod | Role |
+|---|---|
+| IndustrialDeco | Industrial decoration |
+| Engineer's Decor & Controls Reforged | Industrial decoration and controls |
+
+Expanded should widen the options for industrial building, not change the overall look of the game.
 
 ---
 
-# 3. Mody, které již jsou ve Standardu
+# 3. Mods that are already in Standard
 
-Následující mody se nemají omylem znovu považovat za nové přírůstky Expanded.
+The following mods must not be mistaken for new additions in Expanded.
 
-## Technologie a automatizace
+## Technology and automation
 
 - Mekanism
 - Mekanism Generators
@@ -175,7 +177,7 @@ Následující mody se nemají omylem znovu považovat za nové přírůstky Exp
 - Additional Pipes CE
 - Logistics: Automation
 - Applied Energistics 2
-- ProjectRed – všechny vybrané moduly
+- ProjectRed – all selected modules
 - Extreme Reactors
 - Railcraft Reborn
 - Forestry CE
@@ -183,7 +185,7 @@ Následující mody se nemají omylem znovu považovat za nové přírůstky Exp
 - EnderStorage
 - Sophisticated Storage
 
-## Další obsah
+## Other content
 
 - Amplified Nether
 - Repurposed Structures
@@ -202,369 +204,369 @@ Následující mody se nemají omylem znovu považovat za nové přírůstky Exp
 - FramedBlocks
 - ProjectE
 
-Dále jsou ve Standardu již ověřené základní QoL, grafické, zvukové a optimalizační mody.
+Standard also contains proven basic QoL, graphics, sound and performance mods.
 
-Mezi ověřené patří například Jade, JEI, Xaero's Minimap, Xaero's World Map, Sodium, Iris, Sodium Extra, Distant Horizons, ModernFix, FerriteCore, ImmediatelyFast a Entity Culling.
+Proven ones include, for example, Jade, JEI, Xaero's Minimap, Xaero's World Map, Sodium, Iris, Sodium Extra, Distant Horizons, ModernFix, FerriteCore, ImmediatelyFast and Entity Culling.
 
-Snow Under Trees a RoadWeaver jsou také již ověřené a vybrané pro Standard.
+Snow Under Trees and RoadWeaver are also proven and selected for Standard.
 
 ---
 
-# 4. Technologie a automatizace – architektura Expanded
+# 4. Technology and automation – the architecture of Expanded
 
-## 4.1 Role jednotlivých systémů
+## 4.1 Roles of the systems
 
-Jednotlivé systémy mají mít vlastní účel:
+Each system should have its own purpose:
 
-| Systém | Specializace |
+| System | Specialisation |
 |---|---|
-| BuildCraft | Fyzická potrubní přeprava a jednoduchá automatizace |
-| Logistics: Automation | Inteligentní lokální zásobování a menší automatizované procesy |
-| Applied Energistics 2 | Digitální skladování, komplexní plánování a automatizované crafting procesy |
-| Mekanism | Pokročilé výrobní stroje a chemické procesy |
-| Immersive Engineering | Fyzická průmyslová výroba a multiblocky |
-| IC2 | Klasické průmyslové zpracování |
-| PneumaticCraft | Pneumatické a tlakové procesy |
-| Forestry | Vlastní výrobní a zemědělské procesy |
-| Railcraft | Železniční přeprava mezi provozy |
+| BuildCraft | Physical pipe transport and simple automation |
+| Logistics: Automation | Smart local supply and smaller automated processes |
+| Applied Energistics 2 | Digital storage, complex planning and automated crafting |
+| Mekanism | Advanced production machines and chemical processes |
+| Immersive Engineering | Physical industrial production and multiblocks |
+| IC2 | Classic industrial processing |
+| PneumaticCraft | Pneumatic and pressure processes |
+| Forestry | Its own production and farming processes |
+| Railcraft | Rail transport between facilities |
 
-Logistics: Automation má fungovat jako specializovaný logistický systém vedle AE2, nikoliv jako povinný předstupeň AE2 nebo jeho úplná náhrada.
+Logistics: Automation should work as a specialised logistics system next to AE2, not as a required step before AE2 or a full replacement for it.
 
-AE2 zůstává hlavním digitálním skladovacím a crafting systémem.
+AE2 remains the main digital storage and crafting system.
 
-BuildCraft zůstává fyzickou potrubní infrastrukturou.
+BuildCraft remains the physical pipe infrastructure.
 
-Mekanism a IE mají zachovat vlastní přístup k výrobě.
+Mekanism and IE should keep their own approach to production.
 
-## 4.2 Sdílení strojů mezi logistickými systémy
+## 4.2 Sharing machines between logistics systems
 
-**Potvrzené rozhodnutí: Více logistických systémů může současně pracovat s jedním strojem.**
+**Confirmed decision: several logistics systems can work with one machine at the same time.**
 
-Například:
+For example:
 
-- BuildCraft přivádí suroviny.
-- Logistics doplňuje zásoby.
-- AE2 zadává výrobní požadavky a odebírá výsledky.
-- Samotný stroj zachovává vlastní konfiguraci slotů a stran.
+- BuildCraft brings in raw materials.
+- Logistics refills supplies.
+- AE2 requests production and collects the results.
+- The machine itself keeps its own slot and side configuration.
 
-To musí fungovat přirozeně přes skutečné inventáře a jejich rozhraní.
+This must work naturally through real inventories and their interfaces.
 
-Nechceme speciální obcházení inventářů ani úpravy, které by umožňovaly vkládat předměty do nepovolených slotů.
+We do not want special ways around inventories, or changes that would allow items to be inserted into forbidden slots.
 
-Je nutné testovat:
+To be tested:
 
-- souběžné vkládání a odebírání;
-- duplicitní požadavky;
-- závody mezi logistickými systémy;
-- plné výstupní sloty;
-- vedlejší produkty;
-- obnovení výroby po uvolnění výstupu;
-- správné rozpoznávání dostupných zásob.
+- inserting and extracting at the same time;
+- duplicate requests;
+- races between logistics systems;
+- full output slots;
+- by-products;
+- production resuming after the output is freed;
+- correct detection of available supplies.
 
-## 4.3 Propojení výrobních řetězců
+## 4.3 Connecting production chains
 
-Cílový model:
+The target model:
 
-AE2 plánuje výrobu a zadává požadavky. Logistics může zajišťovat lokální zásobování, BuildCraft fyzickou přepravu a výrobní stroje provádějí vlastní procesy.
+AE2 plans production and issues requests. Logistics can handle local supply, BuildCraft physical transport, and the production machines run their own processes.
 
-Výsledky se vracejí do skladu nebo pokračují do dalších výrobních fází.
+Results return to storage or continue to further production stages.
 
-Toto je cílová architektura, nikoliv předpoklad, že všechny tyto integrace již fungují. Konkrétní podporu Pattern Providerů, Logistics a jednotlivých strojů je nutné ověřit.
+This is the target architecture, not an assumption that all these integrations already work. The actual support of Pattern Providers, Logistics and individual machines has to be verified.
 
 ---
 
-# 5. Materiály, chemie a recepty
+# 5. Materials, chemistry and recipes
 
-## 5.1 Základní filozofie
+## 5.1 Core philosophy
 
-- Jeden oficiální zdroj generování pro každý sdílený materiál.
-- Ekvivalentní materiály lze sjednotit.
-- Unifikace nesmí automaticky znamenat sloučení různých výrobních procesů.
-- Unikátní materiály a komponenty zůstávají zachované.
-- Původní recepty se mění jen při konkrétním důvodu.
+- One official source of generation for each shared material.
+- Equivalent materials can be unified.
+- Unification must not automatically mean merging different production processes.
+- Unique materials and components are kept.
+- Original recipes change only for a specific reason.
 
-V prototypu Standard již používáme Almost Unified a KubeJS pro sjednocování materiálů a světového generování.
+The Standard prototype already uses Almost Unified and KubeJS to unify materials and world generation.
 
-## 5.2 Ocel, slitiny a chemické suroviny
+## 5.2 Steel, alloys and chemical materials
 
-Chceme sjednotit skutečně ekvivalentní materiály, například:
+We want to unify truly equivalent materials, for example:
 
-- ocel;
-- bronz;
-- mosaz;
-- síru;
-- ledek;
-- další společné chemické suroviny.
+- steel;
+- bronze;
+- brass;
+- sulfur;
+- saltpeter;
+- other shared chemical materials.
 
-Podobné názvy nejsou samy o sobě dostatečným důvodem pro sjednocení.
+Similar names alone are not a sufficient reason for unification.
 
-## 5.3 Guma a plasty
+## 5.3 Rubber and plastics
 
-Potvrzený přístup:
+Confirmed approach:
 
-- IC2 Rubber a Industrial Foregoing Dry Rubber sjednotit, pokud mají skutečně ekvivalentní vlastnosti.
-- Industrial Foregoing Latex zůstává samostatnou surovinou.
-- PneumaticCraft Plastic zůstává samostatný.
-- Industrial Foregoing Plastic zůstává samostatný.
-- Immersive Engineering Duroplast zůstává samostatný.
+- Unify IC2 Rubber and Industrial Foregoing Dry Rubber if their properties are truly equivalent.
+- Industrial Foregoing Latex stays a separate material.
+- PneumaticCraft Plastic stays separate.
+- Industrial Foregoing Plastic stays separate.
+- Immersive Engineering Duroplast stays separate.
 
-## 5.4 Zpracování rud
+## 5.4 Ore processing
 
-Zachovat tři odlišné přístupy:
+Keep three different approaches:
 
-- IC2 – klasické a relativně jednoduché zpracování.
-- Immersive Engineering – fyzické průmyslové zpracování.
-- Mekanism – pokročilé vícestupňové zpracování.
+- IC2 – classic and relatively simple processing.
+- Immersive Engineering – physical industrial processing.
+- Mekanism – advanced multi-stage processing.
 
-Mekanism má zůstat technologicky nejpokročilejší a nejefektivnější.
+Mekanism should remain the most advanced and the most efficient.
 
-**Nesnižovat jeho původní výtěžnost a neměnit jeho základní recepty jen kvůli balancování.**
+**Do not lower its original yields and do not change its basic recipes only for the sake of balance.**
 
-Náročnost pokročilého zpracování má vycházet z infrastruktury, energie, vody, chemikálií, počtu strojů a logistiky.
+The difficulty of advanced processing should come from infrastructure, energy, water, chemicals, the number of machines and logistics.
 
-## 5.5 Elektronika
+## 5.5 Electronics
 
-Neslučovat jednotlivé elektronické systémy:
+Do not merge the individual electronics systems:
 
 - IC2 Electronic Circuits;
-- Mekanism Control Circuits – Basic až Ultimate;
+- Mekanism Control Circuits – Basic to Ultimate;
 - PneumaticCraft PCB;
-- IE komponenty.
+- IE components.
 
-Společné základní materiály mohou být sjednoceny a vybrané komponenty mohou být použity v receptech jiných modů, ale nesmí vzniknout jeden univerzální obvod, který nahradí všechny původní systémy.
+Shared basic materials can be unified and selected components can be used in recipes of other mods, but there must not be one universal circuit that replaces all the original systems.
 
 ---
 
-# 6. Energetická architektura
+# 6. Energy architecture
 
-Tato část byla během plánování několikrát upřesněna. Platí následující finální koncepce:
+This part was refined several times during planning. The following final concept applies:
 
-| Mod | Energetický systém | Pravidla |
+| Mod | Energy system | Rules |
 |---|---|---|
-| Mekanism | FE / interně Joules | Sdílený FE |
-| Immersive Engineering | FE | Sdílený FE |
-| Extreme Reactors | FE | Sdílený FE |
-| IC2 Refactored | EU | Samostatná síť |
-| BuildCraft CE | MJ + FE | Zachovat nativní FE/MJ propojení |
-| PneumaticCraft | Stlačený vzduch | Vlastní síť a nativní převodníky |
+| Mekanism | FE / Joules internally | Shared FE |
+| Immersive Engineering | FE | Shared FE |
+| Extreme Reactors | FE | Shared FE |
+| IC2 Refactored | EU | Separate network |
+| BuildCraft CE | MJ + FE | Keep the native FE/MJ connection |
+| PneumaticCraft | Compressed air | Its own network and native converters |
 
 ### BuildCraft
 
-Ve Standardu již funguje s MJ i FE prostřednictvím vlastních komponent:
+In Standard it already works with both MJ and FE through its own components:
 
 - FE Pipes;
 - Kinesis Pipes;
 - FE Engine;
 - MJ Dynamo.
 
-Toto chování zachovat i v Expanded.
+Keep this behaviour in Expanded too.
 
-Nejde o důvod sjednotit MJ a FE jako jeden systém. Jde o nativní možnosti BuildCraftu.
+This is not a reason to unify MJ and FE into one system. These are native options of BuildCraft.
 
 ### PneumaticCraft
 
-PneumaticCraft si zachovává vlastní tlakovou síť.
+PneumaticCraft keeps its own pressure network.
 
-Jeho nativní energetické převodníky chceme zachovat, pokud jsou dostupné v používané verzi. Nepřidávat další univerzální převodníky mimo původní mechaniky.
+We want to keep its native energy converters if they are available in the version we use. Do not add other universal converters beyond the original mechanics.
 
 ### IC2
 
-EU zůstává oddělené. Nechceme přímé sjednocení IC2 EU s FE ani automaticky přidávat IC2 EU → FE převodník.
+EU stays separate. We do not want to unify IC2 EU directly with FE or to add an IC2 EU → FE converter automatically.
 
-### Obecné pravidlo
+### General rule
 
-Nepřidávat univerzální konvertory jen kvůli propojení všech systémů.
+Do not add universal converters only to connect all systems.
 
-Nativní možnosti jednotlivých modů zachovat, ale ověřit jejich účinnost a případné energetické smyčky.
-
----
-
-# 7. Tekutiny a chemie
-
-Potvrzená filozofie:
-
-- Co nejširší kompatibilita standardních fluidních rozhraní.
-- Zachování vlastních potrubí, nádrží a výrobních procesů jednotlivých modů.
-- Společná ropa, pokud to technicky umožňují fluidní systémy.
-- Samostatné rafinerie a produktové řetězce BuildCraftu, PneumaticCraftu a Immersive Engineeringu.
-- Paliva neslučovat automaticky.
-- Chemické produkty sjednocovat pouze při skutečné ekvivalenci.
-
-Je nutné rozlišovat:
-
-1. Kompatibilitu transportu.
-2. Kompatibilitu receptů.
-3. Skutečnou identitu tekutiny.
-
-Pouhé přidání tekutin do stejného tagu neznamená, že jsou ve všech strojích zaměnitelné.
+Keep the native options of each mod, but verify their efficiency and possible energy loops.
 
 ---
 
-# 8. Redstone a řízení
+# 7. Fluids and chemistry
 
-Redstone má fungovat jako propojený ekosystém.
+Confirmed philosophy:
 
-| Mod | Specializace |
+- The widest possible compatibility of standard fluid interfaces.
+- Each mod keeps its own pipes, tanks and production processes.
+- Shared oil, if the fluid systems make it technically possible.
+- Separate refineries and product chains for BuildCraft, PneumaticCraft and Immersive Engineering.
+- Do not merge fuels automatically.
+- Unify chemical products only when they are truly equivalent.
+
+It is necessary to distinguish:
+
+1. Transport compatibility.
+2. Recipe compatibility.
+3. The real identity of a fluid.
+
+Adding fluids to the same tag does not by itself mean that they are interchangeable in all machines.
+
+---
+
+# 8. Redstone and control
+
+Redstone should work as a connected ecosystem.
+
+| Mod | Specialisation |
 |---|---|
-| ProjectRed | Pokročilá logika, kabeláž, logické brány a bundled signály |
-| BuildCraft | Pipe Gates a lokální řízení |
-| Immersive Engineering | Průmyslové redstone vstupy a výstupy |
-| Mekanism | Nativní ovládání strojů a továren |
-| AE2 | Level Emitters a řízení podle stavu digitální sítě |
+| ProjectRed | Advanced logic, wiring, logic gates and bundled signals |
+| BuildCraft | Pipe Gates and local control |
+| Immersive Engineering | Industrial redstone inputs and outputs |
+| Mekanism | Native control of machines and factories |
+| AE2 | Level Emitters and control by the state of the digital network |
 
-ProjectRed představuje hlavní nástroj pro pokročilou logiku.
+ProjectRed is the main tool for advanced logic.
 
-Ostatní mody si zachovávají vlastní nativní ovládání.
+The other mods keep their own native controls.
 
-AE2 může poskytovat signály podle zásob materiálů a stavu výroby.
+AE2 can provide signals based on material supplies and the state of production.
 
-Bezdrátový redstone má doplňovat kabeláž, nikoliv ji nahrazovat.
+Wireless redstone should complement wiring, not replace it.
 
-### Bezdrátový redstone – dříve vybrané rozdělení
+### Wireless redstone – the earlier selection
 
-| Edice | Mod |
+| Edition | Mod |
 |---|---|
 | Lite | Ranged Wireless Redstone |
 | Standard | Reiko's Wireless Redstone |
 | Expanded | Reiko's Wireless Redstone |
 | Expert | Ranged Wireless Redstone |
 
-ProjectRed zůstává ve všech edicích.
+ProjectRed stays in all editions.
 
 ---
 
-# 9. Doprava – celková filozofie
+# 9. Transport – overall philosophy
 
-Expanded má obsahovat různé druhy dopravy:
+Expanded should contain different kinds of transport:
 
-- železniční dopravu;
-- pozemní vozidla;
-- lodě;
-- letadla a vzducholodě;
-- základní vesmírnou dopravu.
+- railways;
+- land vehicles;
+- ships;
+- planes and airships;
+- basic space travel.
 
-Jednotlivé systémy mají mít odlišné využití a zachovat vlastní mechaniky.
+Each system should have a different use and keep its own mechanics.
 
-Ad Astra je pouze menší vedlejší obsah. Plnohodnotná vesmírná edice může vzniknout později.
-
----
-
-# 10. Obsah, který do Expanded nyní nechceme
-
-- Magic / magické systémy – výslovně vyloučeny.
-- Create – nezařazovat.
-- Little Logistics – nezařazovat do aktuálního plánu.
-- Aether – případně budoucí tematická edice.
-- Ad Astra: Planets – odloženo pro Voltkit Space.
-- Další konkurenční vesmírné systémy – nepřidávat.
-- Další samostatné modifikace na zpracování rud a paliv – nyní nepřidávat.
-- Nav's Motors – nebyl vybrán.
-
-Případná budoucí edice Arcane může řešit magii, ale nepatří do Expanded.
+Ad Astra is only smaller side content. A full space edition may come later.
 
 ---
 
-# 11. Jak má Claude s projektem pracovat
+# 10. Content we do not want in Expanded now
 
-Tato část je důležitá. Nechceme další teoretický návrh modpacku, ale praktickou práci s existující instancí.
+- Magic / magic systems – explicitly excluded.
+- Create – not included.
+- Little Logistics – not included in the current plan.
+- Aether – possibly a future themed edition.
+- Ad Astra: Planets – postponed to Voltkit Space.
+- Other competing space systems – not added.
+- Other separate ore and fuel processing mods – not added now.
+- Nav's Motors – not selected.
 
-## 11.1 Nejprve zjistit skutečný stav
+A possible future edition, Arcane, may cover magic, but it does not belong in Expanded.
 
-Před úpravami:
+---
 
-1. Prohlédnout skutečný obsah instance a seznam JAR souborů.
-2. Zjistit přesné verze modů.
-3. Zkontrolovat konfigurace, KubeJS skripty a data packy.
-4. Rozlišit již hotové věci od těch, které jsou pouze plánované.
-5. Identifikovat konflikty, duplicity a chybějící závislosti.
-6. Ověřit, že používané mody skutečně podporují Minecraft 1.21.1 a NeoForge.
+# 11. How Claude should work on the project
 
-Nepředpokládat, že funkce známá ze starších verzí existuje i v aktuální verzi.
+This part is important. We do not want another theoretical modpack design, but practical work with the existing instance.
 
-Nepředpokládat, že dokumentace pro Forge automaticky platí pro NeoForge.
+## 11.1 Find out the real state first
 
-## 11.2 Priorita zdrojů informací
+Before making changes:
 
-Při ověřování používat v tomto pořadí:
+1. Look through the real content of the instance and the list of JAR files.
+2. Find out the exact mod versions.
+3. Check the configuration, KubeJS scripts and data packs.
+4. Separate finished things from those that are only planned.
+5. Identify conflicts, duplicates and missing dependencies.
+6. Verify that the mods used really support Minecraft 1.21.1 and NeoForge.
 
-1. Skutečné soubory a chování používané verze modu.
-2. Dokumentaci a zdrojový kód přesné verze.
-3. Oficiální stránky a changelogy projektu.
-4. Issue tracker a diskuse vývojářů.
-5. Komunitní informace jako doplňkový zdroj.
+Do not assume that a feature known from older versions exists in the current one.
 
-Pokud něco není ověřeno, jasně to označit.
+Do not assume that documentation for Forge automatically applies to NeoForge.
 
-Nevymýšlet názvy konfiguračních položek, receptů, tagů ani API.
+## 11.2 Priority of information sources
 
-## 11.3 Způsob provádění změn
+When verifying something, use this order:
 
-- Upřednostňovat nativní konfiguraci.
-- Potom využívat existující kompatibilní integrace.
-- KubeJS používat pro recepty, tagy, unifikaci a přiměřené integrační úpravy.
-- Vlastní kompatibilitní mod vytvářet pouze tehdy, když chybí důležitá funkce a jiné řešení není vhodné.
-- Zachovávat původní mechaniky modů.
-- Nedělat plošné rebalance.
-- Každou významnou změnu dokumentovat.
-- Před úpravami zachovat možnost návratu k původnímu stavu.
+1. The real files and behaviour of the mod version in use.
+2. Documentation and source code of the exact version.
+3. Official project pages and changelogs.
+4. Issue trackers and developer discussions.
+5. Community information as an additional source.
 
-## 11.4 Testování
+If something is not verified, mark it clearly.
 
-Důležité je testovat skutečnou hru, nikoliv jen to, zda se instance spustí.
+Do not make up names of configuration options, recipes, tags or APIs.
 
-Testovat zejména:
+## 11.3 How to make changes
 
-- nové generování světa;
-- generování rud a struktur;
-- recepty a materiálovou unifikaci;
-- automatizaci inventářů;
-- fluidní transport;
-- energetické sítě;
+- Prefer native configuration.
+- Then use existing compatibility integrations.
+- Use KubeJS for recipes, tags, unification and reasonable integration changes.
+- Create a custom compatibility mod only when an important function is missing and no other solution is suitable.
+- Keep the original mechanics of the mods.
+- Do not make sweeping rebalances.
+- Document every significant change.
+- Before making changes, keep a way back to the original state.
+
+## 11.4 Testing
+
+It is important to test the real game, not only whether the instance starts.
+
+Test especially:
+
+- new world generation;
+- generation of ores and structures;
+- recipes and material unification;
+- inventory automation;
+- fluid transport;
+- energy networks;
 - redstone;
-- velké výrobní linky;
-- logistické systémy;
-- dopravu;
-- dlouhodobý provoz a výkon.
+- large production lines;
+- logistics systems;
+- transport;
+- long-term operation and performance.
 
-Při testování automatizace věnovat pozornost plným inventářům, vedlejším produktům, duplicitním požadavkům, souběžným operacím a ztrátám předmětů.
-
----
-
-# 12. Co zatím není definitivně uzavřeno
-
-Následující položky vyžadují praktické ověření:
-
-- Přesná kompatibilita Small Ships a Immersive Aircraft s cílovou verzí.
-- Automobility a jeho palivové systémy.
-- Ad Astra a případný Giselle Addon.
-- Kompatibilita Terralith + Tectonic.
-- Generování Incendium a BetterEnd: New Dawn.
-- Integrace Mekanismu, IC2, IE a PneumaticCraftu.
-- Spolupráce AE2 a Logistics: Automation při externím craftingu.
-- Současné používání více logistických systémů na jednom stroji.
-- Fluidní kompatibilita jednotlivých potrubí a strojů.
-- Převodníky BuildCraftu a PneumaticCraftu a jejich energetická účinnost.
-- Případné konflikty mezi modifikacemi generování světa.
-
-Nejde o důvod tyto mody automaticky vyřadit. Jde o seznam věcí, které je potřeba ověřit v praxi.
+When testing automation, pay attention to full inventories, by-products, duplicate requests, simultaneous operations and lost items.
 
 ---
 
-# 13. Výsledný charakter Voltkit Expanded
+# 12. What is not settled yet
 
-Voltkit Expanded má být:
+The following points need practical verification:
 
-- technologicky zaměřený sandbox;
-- bohatší než Standard, ale stále přístupný;
-- založený na různorodých technologických systémech;
-- otevřený alternativním způsobům automatizace;
-- zaměřený na průmysl, dopravu a průzkum;
-- bez magie a bez povinné questové linie;
-- věrný původním mechanikám jednotlivých modů;
-- dobře propojený, ale ne uměle sjednocený.
+- The exact compatibility of Small Ships and Immersive Aircraft with the target version.
+- Automobility and its fuel systems.
+- Ad Astra and possibly the Giselle Addon.
+- Compatibility of Terralith + Tectonic.
+- Generation of Incendium and BetterEnd: New Dawn.
+- Integration of Mekanism, IC2, IE and PneumaticCraft.
+- Cooperation of AE2 and Logistics: Automation in external crafting.
+- Using several logistics systems on one machine at the same time.
+- Fluid compatibility of the individual pipes and machines.
+- BuildCraft and PneumaticCraft converters and their energy efficiency.
+- Possible conflicts between world generation mods.
 
-Hráč by měl mít možnost vybudovat jednoduchou potrubní továrnu, komplexní digitální automatizaci, fyzickou průmyslovou výrobu nebo jejich kombinaci.
+This is not a reason to drop these mods automatically. It is a list of things that need to be verified in practice.
 
-**Hlavní princip: jednotlivé mody mají spolupracovat, ale nemají ztratit vlastní identitu.**
+---
 
-Voltkit Expanded není soutěž o co největší počet modů. Je to snaha vytvořit soudržný technologický svět, ve kterém má každý systém své místo a hráč má svobodu rozhodnout, jak ho využije.
+# 13. The resulting character of Voltkit Expanded
+
+Voltkit Expanded should be:
+
+- a technology-focused sandbox;
+- richer than Standard, but still accessible;
+- built on diverse technological systems;
+- open to alternative ways of automation;
+- focused on industry, transport and exploration;
+- without magic and without a mandatory quest line;
+- faithful to the original mechanics of each mod;
+- well connected, but not artificially unified.
+
+Players should be able to build a simple pipe factory, complex digital automation, physical industrial production, or a combination of them.
+
+**Main principle: the mods should work together, but must not lose their own identity.**
+
+Voltkit Expanded is not a contest for the largest number of mods. It is an effort to create a coherent technological world in which every system has its place and players are free to decide how to use it.

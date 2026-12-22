@@ -29,7 +29,7 @@ ROADWEAVER_CPU_KEYS = ["sharedWorkerThreads", "initialGenerationThreads", "maxCo
 ROADWEAVER_DEFAULTS = {"openclCoarseSamplingEnabled": True, "openclAccurateSamplingEnabled": True,
                        "openclDevicePreference": "AUTO", "openclMinSamples": 1024, "openclValidateSamples": False}
 
-# Never packed (see CLAUDE.md, "Před exportem / vydáním"); glob-like prefixes relative to the instance
+# Never packed (caches, personal and developer files); glob-like prefixes relative to the instance
 NOT_PACKED = ["saves", "logs", "crash-reports", "local", ".cache", "downloads", "command_history.txt",
               "usercache.json", "usernamecache.json", "patchouli_data.json", "xaero", "XaeroWaypoints_BACKUP*",
               "fancymenu_data", "dynamic-*-cache", "config/jei/world", "config/roadweaver/structure_cache_overworld.json",

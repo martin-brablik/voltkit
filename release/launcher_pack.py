@@ -23,12 +23,15 @@ BUNDLED = {
     "ic2-neoforge-": "AGPL-3.0, no longer listed on CurseForge",
     "roadweaver-neoforge-": "MIT, this version is not on CurseForge",
     "zoomify-neoforge-": "LGPL-3.0, CurseForge doesn't let launchers download it (Prism asked for a manual download)",
+    "immersive_engineer_decor_controls_tool_reforged-": "MIT, CurseForge doesn't let launchers download it",
+    "automobility-": "MIT, the 1.21.1 version is not on CurseForge",
 }
 # mods installed from Modrinth, so ATLauncher doesn't know their CurseForge file: jar -> (project ID, file ID)
 CURSEFORGE_IDS = {
     "sophisticatedcore-1.21.1-1.5.44.2506.jar": (618298, 9893448),
     "sophisticatedstorage-1.21.1-1.6.24.2256.jar": (619320, 9922514),
     "kubejs-neoforge-2101.7.2-build.381.jar": (238086, 9396059),
+    "SnowRealMagic-1.21.1-NeoForge-12.2.11.jar": (308663, 10370896),
 }
 
 

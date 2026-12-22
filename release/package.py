@@ -4,7 +4,7 @@
 #   (normally through ./voltkit.sh package <edition>)
 #
 # The instance is not touched: the packed files are copied into a staging folder first, and only the
-# copies get the release settings (CLAUDE.md, "Před exportem / vydáním"):
+# copies get the release settings (personal and CPU-specific values reset):
 #   options.txt                 volume 100 %, music on, GUI scale auto, vanilla clouds/FPS, no advanced
 #                               tooltips (keybinds from tools/fix_keybinds.py stay)
 #   config/iris.properties      shaders off, no shaderpack selected (nothing is forced on players)
