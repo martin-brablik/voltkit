@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "projecte"
+	group: ""
+	icon: {
+		id: "projecte:philosophers_stone"
+	}
+	id: "31C5C38E14AA22CF"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6FFBA6B9DCCCB536"
+			tasks: [{
+				id: "375803B1AC610C6F"
+				item: { count: 1, id: "projecte:philosophers_stone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6FFBA6B9DCCCB536"]
+			id: "554CA4FC940AC3B1"
+			tasks: [{
+				id: "3691DDCCC9FE0C71"
+				item: { count: 1, id: "projecte:transmutation_table" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["554CA4FC940AC3B1"]
+			id: "2FB51E96CDB37671"
+			tasks: [{
+				id: "04AFCA426E8E7A26"
+				item: { count: 1, id: "projecte:collector_mk1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["554CA4FC940AC3B1"]
+			id: "027A06968A26CA2D"
+			tasks: [{
+				id: "1DFEFD1DE1BBAC54"
+				item: { count: 1, id: "projecte:condenser_mk1" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2FB51E96CDB37671"]
+			id: "226F2536187E1976"
+			tasks: [{
+				id: "400E276C4F87AC3F"
+				item: { count: 1, id: "projecte:klein_star_ein" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["027A06968A26CA2D"]
+			id: "7B651A9CB1B83DF2"
+			tasks: [{
+				id: "6899923E78F06A22"
+				item: { count: 1, id: "projecte:dark_matter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7B651A9CB1B83DF2"]
+			id: "3C70B55EEFC35923"
+			tasks: [{
+				id: "147AB6D4E26E672F"
+				item: { count: 1, id: "projecte:red_matter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6FFBA6B9DCCCB536"]
+			id: "41CDDE84A64AD5DB"
+			tasks: [
+				{
+					id: "354923A30DBD535A"
+					item: { count: 1, id: "projecte:alchemical_chest" }
+					type: "item"
+				}
+				{
+					id: "0A3E03781BC54742"
+					item: { count: 1, id: "projecte:white_alchemical_bag" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6FFBA6B9DCCCB536"]
+			id: "2CE65835C13051BD"
+			optional: true
+			tasks: [
+				{
+					id: "147F3E570BC64F0B"
+					item: { count: 1, id: "projecte:alchemical_coal" }
+					type: "item"
+				}
+				{
+					id: "3E5D69D04D29A09C"
+					item: { count: 1, id: "projecte:mobius_fuel" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2FB51E96CDB37671"]
+			id: "47E339C9AD630EC6"
+			tasks: [{
+				id: "1AE9E17E0C00DE84"
+				item: { count: 1, id: "projecte:relay_mk1" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["226F2536187E1976"]
+			id: "151AC9E6357DB517"
+			optional: true
+			tasks: [{
+				id: "173AE7A7BCE9E7C4"
+				item: { count: 1, id: "projecte:collector_mk2" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["7B651A9CB1B83DF2"]
+			id: "114E757769E0F644"
+			tasks: [{
+				id: "40FC53F32BEB061D"
+				item: { count: 1, id: "projecte:dm_pick" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3C70B55EEFC35923"]
+			id: "60104840FF319AFA"
+			optional: true
+			tasks: [{
+				id: "29C6D7C0CAB544AE"
+				item: { count: 1, id: "projecte:rm_pick" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["114E757769E0F644"]
+			id: "740976B9B6740496"
+			optional: true
+			tasks: [
+				{
+					id: "7CE84ABABE81F5DD"
+					item: { count: 1, id: "projecte:swiftwolf_rending_gale" }
+					type: "item"
+				}
+				{
+					id: "33C1B2A375B91D67"
+					item: { count: 1, id: "projecte:black_hole_band" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.25d
+		}
+	]
+}

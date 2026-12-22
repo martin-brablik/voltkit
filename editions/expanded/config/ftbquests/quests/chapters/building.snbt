@@ -1,0 +1,113 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "building"
+	group: ""
+	icon: {
+		id: "framedblocks:framed_hammer"
+	}
+	id: "78C7A458763588A8"
+	images: [ ]
+	order_index: 14
+	quest_links: [ ]
+	quests: [
+		{
+			id: "359B2106B3FBA9C7"
+			tasks: [{
+				id: "389DB7F90A832008"
+				item: { count: 1, id: "chipped:mason_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4F4EC5B2BE7FDE8B"
+			tasks: [
+				{
+					id: "7AC983461FC2692A"
+					item: { count: 1, id: "framedblocks:framed_cube" }
+					type: "item"
+				}
+				{
+					id: "2B2C52AE5DE76FE1"
+					item: { count: 1, id: "framedblocks:framed_hammer" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:oak_stairs"
+			}
+			id: "7FEA319DDB792277"
+			tasks: [{
+				id: "31B9442FFAC095FE"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "35437E22CC951092"
+			tasks: [{
+				id: "7099CB7E61DCE15F"
+				item: { count: 1, id: "supplementaries:jar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "48683C04E227DBBF"
+			tasks: [{
+				id: "251DA9ACFDD8C57F"
+				item: { count: 1, id: "another_furniture:oak_chair" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "17D3AA22137372B5"
+			tasks: [{
+				id: "22F8E3A6F61AF1B8"
+				item: { count: 1, id: "industrialdeco:street_lamp" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "7A66C85FD79C3C06"
+			tasks: [{
+				id: "34E460D5799673A6"
+				item: { count: 1, id: "immersive_engineer_decor_controls_tool_reforged:metal_rung_ladder" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A66C85FD79C3C06"]
+			id: "5EE2B2A81CFDDC58"
+			optional: true
+			tasks: [
+				{
+					id: "2E693939A4FB0168"
+					item: { count: 1, id: "immersive_engineer_decor_controls_tool_reforged:small_lab_furnace" }
+					type: "item"
+				}
+				{
+					id: "68EEFF92C3CFEB64"
+					item: { count: 1, id: "immersive_engineer_decor_controls_tool_reforged:factory_hopper" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+}

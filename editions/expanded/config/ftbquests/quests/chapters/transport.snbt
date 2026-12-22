@@ -1,0 +1,200 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "transport"
+	group: ""
+	icon: {
+		id: "immersive_aircraft:airship"
+	}
+	id: "6230EAE7AF401AF0"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4EE61542AD376941"
+			tasks: [
+				{
+					id: "3CD8C9B8AAD0D0BF"
+					item: { count: 1, id: "automobility:auto_mechanic_table" }
+					type: "item"
+				}
+				{
+					id: "63FF910B37923CB8"
+					item: { count: 1, id: "automobility:automobile_assembler" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EE61542AD376941"]
+			id: "48121F7B1A2D759D"
+			optional: true
+			tasks: [
+				{
+					id: "601003D96CB12BD8"
+					item: { count: 1, id: "automobility:dash_panel" }
+					type: "item"
+				}
+				{
+					id: "49DB5DB7D3DEAAFD"
+					item: { count: 1, id: "automobility:slope" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "080C95D277362C64"
+			tasks: [{
+				id: "747AA3EED2C52388"
+				item: { count: 1, id: "smallships:oak_cog" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["080C95D277362C64"]
+			id: "2DF4305B04FBD75C"
+			optional: true
+			tasks: [{
+				id: "532E0224E9CE2B4D"
+				item: { count: 1, id: "smallships:cannon" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			id: "51ADC7096BB32FF7"
+			tasks: [{
+				id: "44E04A5BA4986A28"
+				item: { count: 1, id: "immersive_aircraft:airship" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["51ADC7096BB32FF7"]
+			id: "2FDD7018E00BCF3D"
+			optional: true
+			tasks: [
+				{
+					id: "00161F8F05D7B71C"
+					item: { count: 1, id: "immersive_aircraft:biplane" }
+					type: "item"
+				}
+				{
+					id: "3466563BF6B44E29"
+					item: { count: 1, id: "immersive_aircraft:gyrodyne" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			id: "79D3C26623DB3296"
+			tasks: [{
+				id: "1E7C24F40D56F196"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["79D3C26623DB3296"]
+			id: "74D1CC3D178AEF5A"
+			tasks: [{
+				id: "07C0FDF439358DFE"
+				item: { count: 1, id: "ad_astra:fuel_refinery" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["79D3C26623DB3296"]
+			id: "1E27074D635058CC"
+			tasks: [
+				{
+					id: "73F598677FB2530C"
+					item: { count: 1, id: "ad_astra:space_suit" }
+					type: "item"
+				}
+				{
+					id: "16C3099B7A006FA1"
+					item: { count: 1, id: "ad_astra:oxygen_loader" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"74D1CC3D178AEF5A"
+				"1E27074D635058CC"
+			]
+			id: "148D2DDBE89D65A3"
+			tasks: [
+				{
+					id: "36B6C09DF471C35F"
+					item: { count: 1, id: "ad_astra:tier_1_rocket" }
+					type: "item"
+				}
+				{
+					id: "64CB4244B923545B"
+					item: { count: 1, id: "ad_astra:launch_pad" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["148D2DDBE89D65A3"]
+			id: "33CD89261CEE9B7B"
+			optional: true
+			tasks: [
+				{
+					id: "16EEA7C5C1B00B86"
+					item: { count: 1, id: "ad_astra:desh_ingot" }
+					type: "item"
+				}
+				{
+					id: "2DD58D07BBF4C0EB"
+					item: { count: 1, id: "ad_astra:tier_2_rocket" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["148D2DDBE89D65A3"]
+			id: "0F92CF830B304497"
+			optional: true
+			tasks: [
+				{
+					id: "5D375313C960591C"
+					item: { count: 1, id: "ad_astra_giselle_addon:oxygen_can" }
+					type: "item"
+				}
+				{
+					id: "6C2A5341C6C0D0F8"
+					item: { count: 1, id: "ad_astra_giselle_addon:fuel_loader" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.75d
+		}
+	]
+}

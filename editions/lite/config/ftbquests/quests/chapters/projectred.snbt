@@ -1,0 +1,141 @@
+{
+	id: "3646BE1AFD50C1FC"
+	group: ""
+	order_index: 5
+	filename: "projectred"
+	icon: {
+		id: "projectred_transmission:red_alloy_wire"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2C18E0FEBA2FD039"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "707F133978BF9451"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_core:ruby"
+					}
+				}
+				{
+					id: "31E4242966708AE3"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_core:sapphire"
+					}
+				}
+				{
+					id: "63267E1E14296335"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_core:peridot"
+					}
+				}
+			]
+		}
+		{
+			id: "42A6B65CCD5C3BED"
+			x: 0.0d
+			y: 1.5d
+			tasks: [
+				{
+					id: "7AD76100D0DA0183"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_core:red_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "45F935359B1990C0"
+			x: 1.5d
+			y: 1.5d
+			dependencies: ["42A6B65CCD5C3BED"]
+			tasks: [
+				{
+					id: "2E986890F192B659"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_transmission:red_alloy_wire"
+					}
+				}
+			]
+		}
+		{
+			id: "656F0AE555CFAA48"
+			x: 3.0d
+			y: 1.5d
+			dependencies: ["45F935359B1990C0"]
+			tasks: [
+				{
+					id: "00406706D5F29B98"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_transmission:neutral_bundled_wire"
+					}
+				}
+			]
+		}
+		{
+			id: "2FE290CCFBDB2402"
+			x: 1.5d
+			y: 3.0d
+			dependencies: ["45F935359B1990C0"]
+			tasks: [
+				{
+					id: "79F4D6EDBBD3A10D"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_integration:timer_gate"
+					}
+				}
+			]
+		}
+		{
+			id: "3737D3BF61358AC9"
+			x: 0.0d
+			y: 3.0d
+			dependencies: ["42A6B65CCD5C3BED"]
+			tasks: [
+				{
+					id: "24DC9CD2A870C5D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_illumination:white_illumar_lamp"
+					}
+				}
+			]
+		}
+		{
+			id: "3C0AB648FA6104D1"
+			x: 3.0d
+			y: 0.0d
+			dependencies: ["2C18E0FEBA2FD039"]
+			tasks: [
+				{
+					id: "1921305D60F15A59"
+					type: "item"
+					item: {
+						count: 1
+						id: "projectred_exploration:white_backpack"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

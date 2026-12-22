@@ -1,0 +1,58 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = false
+  is_enabled = true
+  widget_identifier_revision = 2
+}
+
+menu_background {
+  instance_identifier = voltkit_loading_bg
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/voltkit_background.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mojang_logo
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = progress_bar
+  is_hidden = true
+}
+
+element {
+  element_type = image
+  instance_identifier = voltkit_loading_logo
+  source = [source:local]/config/fancymenu/assets/voltkit_logo_gui.png
+  anchor_point = mid-centered
+  x = -125
+  y = -45
+  width = 250
+  height = 55
+}
+
+element {
+  element_type = drippy_vanilla_bar
+  instance_identifier = voltkit_loading_bar
+  color = #E77C56
+  anchor_point = mid-centered
+  x = -100
+  y = 22
+  width = 200
+  height = 10
+}
+

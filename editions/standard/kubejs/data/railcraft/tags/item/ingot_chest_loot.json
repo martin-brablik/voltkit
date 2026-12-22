@@ -1,0 +1,14 @@
+{
+  "replace": true,
+  "values": [
+    "ic2:steel_ingot",
+    "ic2:tin_ingot",
+    "ic2:lead_ingot",
+    "railcraft:zinc_ingot",
+    "railcraft:brass_ingot",
+    "railcraft:invar_ingot",
+    "ic2:bronze_ingot",
+    "railcraft:nickel_ingot",
+    "railcraft:silver_ingot"
+  ]
+}

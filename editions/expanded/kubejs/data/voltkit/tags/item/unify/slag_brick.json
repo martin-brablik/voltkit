@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "immersiveengineering:slag_brick",
+    "immersive_engineer_decor_controls_tool_reforged:slag_brick_block"
+  ]
+}

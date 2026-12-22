@@ -1,0 +1,259 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "projectred"
+	group: ""
+	icon: {
+		id: "projectred_transmission:red_alloy_wire"
+	}
+	id: "3646BE1AFD50C1FC"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2C18E0FEBA2FD039"
+			tasks: [
+				{
+					id: "707F133978BF9451"
+					item: { count: 1, id: "projectred_core:ruby" }
+					type: "item"
+				}
+				{
+					id: "31E4242966708AE3"
+					item: { count: 1, id: "projectred_core:sapphire" }
+					type: "item"
+				}
+				{
+					id: "63267E1E14296335"
+					item: { count: 1, id: "projectred_core:peridot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "42A6B65CCD5C3BED"
+			tasks: [{
+				id: "7AD76100D0DA0183"
+				item: { count: 1, id: "projectred_core:red_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42A6B65CCD5C3BED"]
+			id: "45F935359B1990C0"
+			tasks: [{
+				id: "2E986890F192B659"
+				item: { count: 1, id: "projectred_transmission:red_alloy_wire" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["45F935359B1990C0"]
+			id: "656F0AE555CFAA48"
+			tasks: [{
+				id: "00406706D5F29B98"
+				item: { count: 1, id: "projectred_transmission:neutral_bundled_wire" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["45F935359B1990C0"]
+			id: "2FE290CCFBDB2402"
+			tasks: [{
+				id: "79F4D6EDBBD3A10D"
+				item: { count: 1, id: "projectred_integration:timer_gate" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["42A6B65CCD5C3BED"]
+			id: "3737D3BF61358AC9"
+			tasks: [{
+				id: "24DC9CD2A870C5D3"
+				item: { count: 1, id: "projectred_illumination:white_illumar_lamp" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2FE290CCFBDB2402"]
+			id: "22C58C6F27CF78FB"
+			tasks: [
+				{
+					id: "09DAE04D8D292FA8"
+					item: { count: 1, id: "projectred_expansion:frame" }
+					type: "item"
+				}
+				{
+					id: "200317B7B883E227"
+					item: { count: 1, id: "projectred_expansion:frame_motor" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2C18E0FEBA2FD039"]
+			id: "4981E15F6F20C2C4"
+			tasks: [{
+				id: "5136DA3453356A9E"
+				item: { count: 1, id: "projectred_expansion:project_bench" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4981E15F6F20C2C4"]
+			id: "3C0AB648FA6104D1"
+			tasks: [{
+				id: "1921305D60F15A59"
+				item: { count: 1, id: "projectred_exploration:white_backpack" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"656F0AE555CFAA48"
+				"22C58C6F27CF78FB"
+			]
+			id: "4D9769BD25531C9E"
+			tasks: [
+				{
+					id: "6DF9F4865E0718D3"
+					item: { count: 1, id: "reikos_signal_tower:radio_transmitter" }
+					type: "item"
+				}
+				{
+					id: "49F861C35389CA83"
+					item: { count: 1, id: "reikos_signal_tower:radio_receiver" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["3737D3BF61358AC9"]
+			id: "067E5DF1A3B4EE2A"
+			tasks: [
+				{
+					id: "7C463942CF735722"
+					item: { count: 1, id: "projectred_core:electrotine_generator" }
+					type: "item"
+				}
+				{
+					id: "50561EB93884A2CF"
+					item: { count: 1, id: "projectred_expansion:battery_box" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["067E5DF1A3B4EE2A"]
+			id: "3410EF7AB8656FCA"
+			tasks: [
+				{
+					id: "12C5185AF7A2C619"
+					item: { count: 1, id: "projectred_expansion:block_breaker" }
+					type: "item"
+				}
+				{
+					id: "522FBC4445236637"
+					item: { count: 1, id: "projectred_expansion:deployer" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["067E5DF1A3B4EE2A"]
+			id: "075652068016F2A7"
+			tasks: [{
+				id: "0C7FAB05BE8D3EBE"
+				item: { count: 1, id: "projectred_expansion:pneumatic_tube" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3C0AB648FA6104D1"]
+			id: "3283B0E7C11B6678"
+			tasks: [{
+				id: "1F9FDEC764165A7C"
+				item: { count: 1, id: "projectred_expansion:auto_crafter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["075652068016F2A7"]
+			id: "61F9ED8C3493EEB5"
+			optional: true
+			tasks: [{
+				id: "61421BE37EEAF643"
+				item: { count: 1, id: "projectred_fabrication:ic_workbench" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4D9769BD25531C9E"]
+			id: "013D2F8FF08ECED6"
+			tasks: [
+				{
+					id: "7C1D764383FD74BA"
+					item: { count: 1, id: "reikos_signal_tower:radio_battery" }
+					type: "item"
+				}
+				{
+					id: "704EE1ECE4D70B54"
+					item: { count: 1, id: "reikos_signal_tower:radio_mast" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["4D9769BD25531C9E"]
+			id: "546D416643577071"
+			optional: true
+			tasks: [
+				{
+					id: "7BD2ADD64ABB0E76"
+					item: { count: 1, id: "reikos_signal_tower:remote_control" }
+					type: "item"
+				}
+				{
+					id: "6F180408E0CDDB17"
+					item: { count: 1, id: "reikos_signal_tower:walkie_talkie" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.75d
+		}
+	]
+}

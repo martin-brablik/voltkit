@@ -1,0 +1,175 @@
+{
+	id: "7FB8BE18E3B2A707"
+	group: ""
+	order_index: 3
+	filename: "storage"
+	icon: {
+		id: "logistics:pipe/basic_logistics_pipe"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "7ECE19E77A82DA1E"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "30867E3E436094CB"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:chest"
+					}
+				}
+			]
+		}
+		{
+			id: "6EFE8C6B9498B2FF"
+			x: 1.5d
+			y: 0.75d
+			dependencies: ["7ECE19E77A82DA1E"]
+			tasks: [
+				{
+					id: "1A8F809F09429E7C"
+					type: "item"
+					item: {
+						count: 1
+						id: "enderstorage:ender_chest"
+					}
+				}
+			]
+		}
+		{
+			id: "21716414562261BC"
+			x: 3.0d
+			y: 0.0d
+			dependencies: ["6EFE8C6B9498B2FF"]
+			tasks: [
+				{
+					id: "23658938686FA2A3"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/basic_logistics_pipe"
+					}
+				}
+			]
+		}
+		{
+			id: "2E185B6F64DD00FD"
+			x: 4.5d
+			y: -0.75d
+			dependencies: ["21716414562261BC"]
+			tasks: [
+				{
+					id: "659B59295669469F"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/provider_logistics_pipe"
+					}
+				}
+				{
+					id: "6B5C2AC458F23651"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/requester_logistics_pipe"
+					}
+				}
+			]
+		}
+		{
+			id: "4F29CD8857B9ACBF"
+			x: 4.5d
+			y: 0.75d
+			dependencies: ["21716414562261BC"]
+			tasks: [
+				{
+					id: "172D2366EF325B02"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/crafting_logistics_pipe"
+					}
+				}
+			]
+		}
+		{
+			id: "1DE9C30B52C46B22"
+			x: 0.0d
+			y: -1.5d
+			dependencies: ["7ECE19E77A82DA1E"]
+			tasks: [
+				{
+					id: "60E8FB7D73325F13"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+				}
+			]
+		}
+		{
+			id: "3B4E9152C9C1E609"
+			x: 1.5d
+			y: -1.5d
+			optional: true
+			dependencies: ["1DE9C30B52C46B22"]
+			tasks: [
+				{
+					id: "01B820379545E905"
+					type: "item"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+				}
+			]
+		}
+		{
+			id: "63546356D4AD52AC"
+			x: 3.0d
+			y: -1.5d
+			dependencies: ["21716414562261BC"]
+			tasks: [
+				{
+					id: "1FAFE66719333748"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/power_junction"
+					}
+				}
+			]
+		}
+		{
+			id: "0858524097C4F085"
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["4F29CD8857B9ACBF"]
+			tasks: [
+				{
+					id: "33C17D082F9327EE"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/chassis_logistics_pipe_mk1"
+					}
+				}
+				{
+					id: "4ACCCDBB8DC75559"
+					type: "item"
+					item: {
+						count: 1
+						id: "logistics:pipe/item_sink_module"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

@@ -1,0 +1,7 @@
+{
+  "block.voltkit.eu_to_fe_converter": "EU to FE Converter",
+  "block.voltkit.fe_to_eu_converter": "FE to EU Converter",
+  "block.voltkit.eu_to_fe_converter.tooltip": "Takes EU from IC2 cables, gives out FE on every side",
+  "block.voltkit.fe_to_eu_converter.tooltip": "Takes FE on every side, sends EU into IC2 cables",
+  "block.voltkit.converter.tooltip.rate": "LV: 32 EU/t = 128 FE/t (1 EU = 4 FE)"
+}

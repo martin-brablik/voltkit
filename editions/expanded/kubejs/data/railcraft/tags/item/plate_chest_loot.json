@@ -1,0 +1,17 @@
+{
+  "replace": true,
+  "values": [
+    "ic2:steel_plate",
+    "ic2:iron_plate",
+    "ic2:tin_plate",
+    "ic2:gold_plate",
+    "ic2:lead_plate",
+    "railcraft:zinc_plate",
+    "railcraft:brass_plate",
+    "railcraft:invar_plate",
+    "ic2:bronze_plate",
+    "ic2:copper_plate",
+    "railcraft:nickel_plate",
+    "railcraft:silver_plate"
+  ]
+}

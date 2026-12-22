@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "voltkit:block/eu_to_fe_converter"
+    }
+  }
+}

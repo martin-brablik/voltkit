@@ -1,0 +1,11 @@
+{
+  "area": 16,
+  "energy_per_block": 60,
+  "energy_multiplier": 1.0,
+  "arm_speed": 0.1,
+  "arm_speed_scaling": 2000.0,
+  "arm_energy": 20,
+  "rain_penalty": 0.7,
+  "scan_rate": 256,
+  "load_chunks": false
+}

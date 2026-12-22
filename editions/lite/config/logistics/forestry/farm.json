@@ -1,0 +1,38 @@
+{
+  "tier": {
+    "basic": {
+      "checks_per_second": 16,
+      "actions_per_second": 4,
+      "energy_capacity": 20000,
+      "max_energy_input": 32
+    },
+    "industrial": {
+      "checks_per_second": 32,
+      "actions_per_second": 8,
+      "energy_capacity": 40000,
+      "max_energy_input": 64
+    },
+    "precision": {
+      "checks_per_second": 64,
+      "actions_per_second": 16,
+      "energy_capacity": 80000,
+      "max_energy_input": 128
+    },
+    "infernal": {
+      "checks_per_second": 128,
+      "actions_per_second": 32,
+      "energy_capacity": 160000,
+      "max_energy_input": 256
+    }
+  },
+  "rf_harvest_crop": 100,
+  "rf_harvest_log": 50,
+  "rf_harvest_leaves": 10,
+  "rf_till": 50,
+  "rf_plant": 50,
+  "rf_upkeep_crop_farm": 0.25,
+  "rf_upkeep_arboretum": 1.5,
+  "reads_per_check": 64,
+  "idle_backoff_base_ticks": 20,
+  "idle_backoff_max_ticks": 200
+}

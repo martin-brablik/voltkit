@@ -1,0 +1,228 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pneumatic"
+	group: ""
+	icon: {
+		id: "pneumaticcraft:air_compressor"
+	}
+	id: "4E154F958C3F524C"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D30F4F10FEFEF69"
+			tasks: [{
+				id: "128BA8F308F871A5"
+				item: { count: 1, id: "pneumaticcraft:ingot_iron_compressed" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D30F4F10FEFEF69"]
+			id: "515E2B825FDA8237"
+			tasks: [
+				{
+					id: "1E539FC9AC03CBA3"
+					item: { count: 1, id: "pneumaticcraft:air_compressor" }
+					type: "item"
+				}
+				{
+					id: "7CAC073068DCD155"
+					item: { count: 1, id: "pneumaticcraft:pressure_tube" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["515E2B825FDA8237"]
+			id: "4DD61CB05BF78B13"
+			tasks: [
+				{
+					id: "0C2F94AE085A2890"
+					item: { count: 1, id: "pneumaticcraft:manometer" }
+					type: "item"
+				}
+				{
+					id: "2411BC1C6636CBD8"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_wrench" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["515E2B825FDA8237"]
+			id: "108C5DD7BD809DF9"
+			tasks: [
+				{
+					id: "28C7A0A85EB1AA86"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_wall" }
+					type: "item"
+				}
+				{
+					id: "12E96452564581C1"
+					item: { count: 1, id: "pneumaticcraft:pressure_chamber_valve" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["515E2B825FDA8237"]
+			id: "4F56175AC39261B8"
+			optional: true
+			tasks: [
+				{
+					id: "48537DA0BF54F2D9"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_dynamo" }
+					type: "item"
+				}
+				{
+					id: "06BA1AA32116D47E"
+					item: { count: 1, id: "pneumaticcraft:flux_compressor" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4DD61CB05BF78B13"]
+			id: "3541FB32EB8155DC"
+			tasks: [{
+				id: "199E6FEFC7AA1837"
+				item: { count: 1, id: "pneumaticcraft:liquid_compressor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3541FB32EB8155DC"
+				"108C5DD7BD809DF9"
+			]
+			id: "685EC1810C024159"
+			tasks: [
+				{
+					id: "7151A484E7BEA2B2"
+					item: { count: 1, id: "pneumaticcraft:refinery" }
+					type: "item"
+				}
+				{
+					id: "3579981DD92DB542"
+					item: { count: 1, id: "pneumaticcraft:refinery_output" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["685EC1810C024159"]
+			id: "1417BC2B9A2C959D"
+			optional: true
+			tasks: [{
+				id: "4EA0CC8F81432D66"
+				item: { count: 1, id: "pneumaticcraft:seismic_sensor" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["685EC1810C024159"]
+			id: "6DD0AF6C463747CB"
+			optional: true
+			tasks: [{
+				id: "5975BD1030885953"
+				item: { count: 1, id: "pneumaticcraft:assembly_controller" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["685EC1810C024159"]
+			id: "1F5DB672F18948A9"
+			optional: true
+			tasks: [{
+				id: "725340589980387C"
+				item: { count: 1, id: "pneumaticcraft:thermopneumatic_processing_plant" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6DD0AF6C463747CB"]
+			id: "35486511040ADC26"
+			optional: true
+			tasks: [
+				{
+					id: "0221239BF5259E64"
+					item: { count: 1, id: "pneumaticcraft:drone" }
+					type: "item"
+				}
+				{
+					id: "4674F9E3ED7680D1"
+					item: { count: 1, id: "pneumaticcraft:programmer" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1F5DB672F18948A9"]
+			id: "11E61CAEC1C9BA6F"
+			optional: true
+			tasks: [
+				{
+					id: "7950145E859AD1DE"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_helmet" }
+					type: "item"
+				}
+				{
+					id: "150C45935DE8FA28"
+					item: { count: 1, id: "pneumaticcraft:pneumatic_chestplate" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["108C5DD7BD809DF9"]
+			id: "7BFF8A32C625A531"
+			optional: true
+			tasks: [{
+				id: "021279C36E1AD1C2"
+				item: { count: 1, id: "pneumaticcraft:elevator_base" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["35486511040ADC26"]
+			id: "31EA360B31145299"
+			optional: true
+			tasks: [{
+				id: "73E5F4FF4526367D"
+				item: { count: 1, id: "pneumaticcraft:amadron_tablet" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+	]
+}

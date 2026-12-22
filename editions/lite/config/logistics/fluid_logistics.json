@@ -1,0 +1,4 @@
+{
+  "fluid_packet_max_mb": 5000,
+  "fluid_endpoint_rf_per_packet": 10
+}

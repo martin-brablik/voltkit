@@ -1,0 +1,121 @@
+{
+  "_comment": "IndustrialJS Machine \u0026 Balance Multipliers. 1.0 \u003d Default Vanilla IC2 Balance.",
+  "generator_output_multiplier": 1.0,
+  "solar_day_output_multiplier": 1.0,
+  "solar_night_output_multiplier": 1.0,
+  "solar_helmet_multiplier": 1.0,
+  "machine_energy_consumption_multiplier": 1.0,
+  "machine_speed_multiplier": 1.0,
+  "molecular_transformer_cost_multiplier": 1.0,
+  "nuclear_reactor_multiplier": 1.0,
+  "reactor_explosion_multiplier": 1.0,
+  "reactor_heat_multiplier": 1.0,
+  "uu_energy_multiplier": 1.0,
+  "matter_amplifier_multiplier": 1.0,
+  "teleporter_cost_multiplier": 1.0,
+  "teleporter_cross_dimension": true,
+  "teleporter_cross_dimension_flat_cost": 1000000.0,
+  "mining_speed_multiplier": 1.0,
+  "armor_absorption_multiplier": 1.0,
+  "armor_energy_cost_multiplier": 1.0,
+  "nano_saber_active_damage": 20.0,
+  "nano_saber_passive_damage": 4.0,
+  "nano_saber_energy_per_hit": 400.0,
+  "nano_saber_armor_bypass": 0.0,
+  "laser_explosive_destruction": true,
+  "quantum_void_protection": true,
+  "quantum_sprint_multiplier": 1.0,
+  "quantum_jump_multiplier": 1.0,
+  "eu_to_fe_ratio": 2.0,
+  "lossless_wrench": false,
+  "disable_radiation": false,
+  "recycler_scrap_chance": 8,
+  "machine_volume_multiplier": 1.0,
+  "audio_disabled": false,
+  "batch_crafter_speed_multiplier": 1.0,
+  "batch_crafter_energy_multiplier": 1.0,
+  "batch_crafter_capacity": 20000,
+  "jetpack_thrust_multiplier": 1.0,
+  "jetpack_height_multiplier": 1.0,
+  "jetpack_energy_cost_multiplier": 1.0,
+  "jetpack_boost_multiplier": 1.0,
+  "rotor_efficiency_multiplier": 1.0,
+  "overclocker_speed_multiplier": 1.0,
+  "overclocker_energy_multiplier": 1.0,
+  "energy_storage_upgrade_bonus": 10000,
+  "transformer_upgrade_tier_bonus": 1,
+  "terraformer_energy_multiplier": 1.0,
+  "terraformer_range_multiplier": 1.0,
+  "crop_growth_multiplier": 1.0,
+  "crop_stat_gain_multiplier": 1.0,
+  "crop_crossing_chance": 1.0,
+  "recycler_blacklist": [
+    "minecraft:glass_bottle"
+  ],
+  "hazmat_items": [
+    "#c:armors/hazmat"
+  ],
+  "hazmat_suits": [],
+  "radioactive_items": [],
+  "mute_tools": [
+    "ic2:forge_hammer",
+    "#c:tools/wrench"
+  ],
+  "machine_multipliers": {
+    "macerator": 1.0,
+    "compressor": 1.0,
+    "extractor": 1.0
+  },
+  "drill_mining_speeds": {
+    "ic2:iridium_drill": 35.0,
+    "ic2:diamond_drill": 16.0
+  },
+  "drill_energy_costs": {
+    "ic2:iridium_drill": 200,
+    "ic2:diamond_drill": 80
+  },
+  "storage_capacities": {
+    "batbox": 40000,
+    "cesu": 300000,
+    "mfe": 4000000,
+    "mfsu": 40000000
+  },
+  "storage_outputs": {
+    "batbox": 32,
+    "cesu": 128,
+    "mfe": 512,
+    "mfsu": 2048
+  },
+  "fuel_rods": {
+    "ic2:fuel_rod_uranium": {
+      "power_multiplier": 1.0,
+      "heat_multiplier": 1.0,
+      "lifespan": 20000
+    }
+  },
+  "solar_helmets": {
+    "ic2:solar_helmet": 1.0
+  },
+  "rotors": {
+    "ic2:rotor_wood": {
+      "efficiency": 1.0,
+      "min_wind": 10,
+      "max_wind": 60
+    }
+  },
+  "electric_armor_capacities": {
+    "ic2:quantum_chestplate": 1.0E7
+  },
+  "electric_armor_transfer_limits": {
+    "ic2:quantum_chestplate": 10000.0
+  },
+  "structure_loot": [
+    {
+      "table": "abandoned_mineshaft",
+      "item": "ic2:iridium_shard",
+      "chance": 0.4,
+      "min_count": 1,
+      "max_count": 2
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "energy_capacity": 20000,
+  "max_energy_input": 128,
+  "energy_per_tick": 20,
+  "input_tank_mb": 4000,
+  "output_tank_mb": 10000
+}

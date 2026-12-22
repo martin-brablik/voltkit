@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "voltkit:eu_to_fe_converter",
+      "required": false
+    },
+    {
+      "id": "voltkit:fe_to_eu_converter",
+      "required": false
+    }
+  ]
+}

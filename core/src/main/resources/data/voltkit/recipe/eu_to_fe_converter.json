@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ic2"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": {
+      "item": "ic2:insulated_copper_cable"
+    },
+    "E": {
+      "item": "ic2:circuit"
+    },
+    "M": {
+      "item": "ic2:machine"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "RRR",
+    "EME",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "voltkit:eu_to_fe_converter"
+  }
+}

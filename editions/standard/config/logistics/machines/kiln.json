@@ -1,0 +1,6 @@
+{
+  "energy_capacity": 10000,
+  "max_energy_input": 128,
+  "energy_per_tick": 20,
+  "rf_per_cook_tick": 10
+}

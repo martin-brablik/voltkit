@@ -1,0 +1,31 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "cz.voltkit.core.mixin",
+  "plugin": "cz.voltkit.core.mixin.VoltkitMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ic2.AbstractCableBlockMixin",
+    "ic2.AddonEnergyCapabilitiesMixin",
+    "ic2.ForgeEnergyItemManagerMixin",
+    "ic2.Ic2CapabilitiesMixin",
+    "ic2.Ic2ForgeEnergyBridgeMixin",
+    "ic2.MekanismEnergyCompatMixin",
+    "ic2.TileEntityTeleporterMixin",
+    "logistics.LogisticsPipeAcceptMixin",
+    "logistics.LogisticsInsertProbeMixin",
+    "logistics.LogisticsSupplierRequeueMixin",
+    "logistics.LogisticsSupplierRoomMixin",
+    "logistics.NetworkControllerAccessor",
+    "logistics.PipeNetworkAccessor",
+    "buildcraftjade.BuildCraftJadeEnergyMixin",
+    "buildcraftjade.BuildCraftJadeUnitMixin"
+  ],
+  "client": [
+    "continuity.ContinuitySkipFramedBlocksMixin",
+    "buildcraft.ModelPluggableItemCacheMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

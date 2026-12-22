@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "bno:basalt_tin_ore"
+  },
+  "result": {
+    "id": "ic2:tin_ore",
+    "count": 2
+  }
+}

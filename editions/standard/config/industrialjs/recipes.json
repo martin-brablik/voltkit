@@ -1,0 +1,59 @@
+[
+  {
+    "_comment": "Example Macerator Recipe: 1 Cobblestone -\u003e 1 Sand",
+    "type": "macerator",
+    "input": "minecraft:cobblestone",
+    "output": "minecraft:sand"
+  },
+  {
+    "_comment": "Example Compressor Recipe: 9 Dirt -\u003e 1 Clay",
+    "type": "compressor",
+    "input": "9x minecraft:dirt",
+    "output": "minecraft:clay"
+  },
+  {
+    "_comment": "Example Extractor Recipe: Dandelion -\u003e 2 Rubber",
+    "type": "extractor",
+    "input": "minecraft:dandelion",
+    "output": "2x ic2:rubber"
+  },
+  {
+    "_comment": "Example Molecular Transformer Recipe: Iron Block -\u003e Gold Block (5M EU)",
+    "type": "molecular_transformer",
+    "input": "minecraft:iron_block",
+    "output": "minecraft:gold_block",
+    "eu_cost": 5000000.0
+  },
+  {
+    "_comment": "Example Matter Fabricator Scrap Amplifier: Cobblestone -\u003e 100 amplifier",
+    "type": "amplifier",
+    "input": "minecraft:cobblestone",
+    "amplification": 100
+  },
+  {
+    "_comment": "Example Mining Laser Super-Heat Smelting: Sand -\u003e Glass",
+    "type": "laser_smelting",
+    "input": "minecraft:sand",
+    "output": "minecraft:glass"
+  },
+  {
+    "_comment": "Example Scrap Box Surprise Drop",
+    "type": "scrapbox",
+    "item": "minecraft:emerald",
+    "weight": 0.05
+  },
+  {
+    "_comment": "Example Canner Enrich: 1000mB Water + Bio Chaff -\u003e 1000mB Biomass",
+    "type": "canner_enrich",
+    "input_fluid": "1000mB minecraft:water",
+    "additive": "ic2:bio_chaff",
+    "output_fluid": "1000mB ic2:biomass"
+  },
+  {
+    "_comment": "Example Canner Bottle: Empty Cell + Fuel Rod -\u003e Uranium Fuel Rod",
+    "type": "canner_bottle",
+    "container": "ic2:empty_cell",
+    "fill": "ic2:fuel_rod",
+    "output": "ic2:fuel_rod_uranium"
+  }
+]

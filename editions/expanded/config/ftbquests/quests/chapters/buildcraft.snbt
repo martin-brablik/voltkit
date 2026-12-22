@@ -1,0 +1,297 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "buildcraft"
+	group: ""
+	icon: {
+		id: "buildcraftbuilders:quarry"
+	}
+	id: "6EABFCC64F2FEBFB"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7F13F4BC2DFA67FB"
+			tasks: [{
+				id: "643C15E86890E837"
+				item: { count: 1, id: "buildcraftcore:wrench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7F13F4BC2DFA67FB"]
+			id: "2B06C3CCC1811155"
+			tasks: [
+				{
+					id: "27A690964D224622"
+					item: { count: 1, id: "buildcrafttransport:wood_item" }
+					type: "item"
+				}
+				{
+					id: "57FD6A5B266AE6D7"
+					item: { count: 1, id: "buildcrafttransport:stone_item" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "518CFB3E65CA5C95"
+			tasks: [{
+				id: "2133615B085D334A"
+				item: { count: 1, id: "buildcraftcore:engine_redstone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["518CFB3E65CA5C95"]
+			id: "05849644E073228C"
+			tasks: [{
+				id: "2E3AFA08D98CB5D3"
+				item: { count: 1, id: "buildcraftenergy:engine_stone" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2B06C3CCC1811155"
+				"05849644E073228C"
+			]
+			id: "0F97CC5AF608447C"
+			tasks: [{
+				id: "2437E38060470424"
+				item: { count: 1, id: "buildcraftbuilders:quarry" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["2B06C3CCC1811155"]
+			id: "5096A3715BF55C89"
+			tasks: [{
+				id: "1871323E834243E3"
+				item: { count: 1, id: "buildcraftcore:marker_volume" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["0F97CC5AF608447C"]
+			id: "3C39FDA3BF6E51DD"
+			tasks: [
+				{
+					id: "39542345ED2F8719"
+					item: { count: 1, id: "buildcraftfactory:pump" }
+					type: "item"
+				}
+				{
+					id: "58C610B8F4FADCB7"
+					item: { count: 1, id: "buildcraftfactory:tank" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3C39FDA3BF6E51DD"]
+			id: "18A9DC52229A8DE4"
+			tasks: [{
+				id: "2D15E4535BAF505B"
+				item: { count: 1, id: "buildcraftenergy:engine_iron" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["18A9DC52229A8DE4"]
+			id: "488ADAD011B1ADCF"
+			tasks: [
+				{
+					id: "76D178BFAD6C3149"
+					item: { count: 1, id: "buildcraftfactory:distiller" }
+					type: "item"
+				}
+				{
+					id: "6B644DC3BC817BD8"
+					item: { count: 1, id: "buildcraftfactory:heat_exchange" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0F97CC5AF608447C"]
+			id: "2B108578A8FC6CBD"
+			tasks: [{
+				id: "509A26C8CA9B3E41"
+				item: { count: 1, id: "buildcraftbuilders:filler" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B108578A8FC6CBD"]
+			id: "270FD66448C2BF49"
+			tasks: [{
+				id: "6202FEA609057032"
+				item: { count: 1, id: "additionalpipes:pipe_items_teleport" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["05849644E073228C"]
+			id: "65D8840EB600F8A9"
+			optional: true
+			tasks: [
+				{
+					id: "5C0C4348F8E43871"
+					item: { count: 1, id: "buildcraftenergy:engine_fe" }
+					type: "item"
+				}
+				{
+					id: "7286C39281007D4F"
+					item: { count: 1, id: "buildcraftenergy:mj_dynamo" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["65D788AA6A631BCE"]
+			id: "10DB9DA29BB81876"
+			optional: true
+			tasks: [{
+				id: "29A753ABEA9ED235"
+				item: { count: 1, id: "buildcraftsilicon:charging_table" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B06C3CCC1811155"]
+			id: "0614E278BDEFB57D"
+			tasks: [
+				{
+					id: "3EFE2F8316B2662F"
+					item: { count: 1, id: "buildcrafttransport:iron_item" }
+					type: "item"
+				}
+				{
+					id: "31D0B00C18E5828E"
+					item: { count: 1, id: "buildcrafttransport:diamond_item" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["518CFB3E65CA5C95"]
+			id: "019F4CA1BD06E6AE"
+			tasks: [{
+				id: "08057A225FCC014A"
+				item: { count: 1, id: "buildcraftfactory:mining_well" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2B06C3CCC1811155"]
+			id: "24D5456EAD0FF868"
+			tasks: [{
+				id: "173938BA023CA85F"
+				item: { count: 1, id: "buildcraftfactory:autoworkbench_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["18A9DC52229A8DE4"]
+			id: "65D788AA6A631BCE"
+			tasks: [
+				{
+					id: "68BDBB26BD48A3E6"
+					item: { count: 1, id: "buildcraftsilicon:laser" }
+					type: "item"
+				}
+				{
+					id: "38FA6701AEC7A2AC"
+					item: { count: 1, id: "buildcraftsilicon:assembly_table" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65D788AA6A631BCE"]
+			id: "70EDF308E823EBDE"
+			optional: true
+			tasks: [{
+				id: "7B46A44762C7FE0D"
+				item: { count: 1, id: "buildcraftsilicon:plug/gate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B108578A8FC6CBD"]
+			id: "63760C3ADC23E4FB"
+			optional: true
+			tasks: [
+				{
+					id: "4522C761616B8367"
+					item: { count: 1, id: "buildcraftbuilders:architect" }
+					type: "item"
+				}
+				{
+					id: "71785072B06044DA"
+					item: { count: 1, id: "buildcraftbuilders:builder" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["70EDF308E823EBDE"]
+			id: "0D95D5BB336AAE99"
+			optional: true
+			tasks: [
+				{
+					id: "00E2F2DE66019A09"
+					item: { count: 1, id: "buildcraftrobotics:robot" }
+					type: "item"
+				}
+				{
+					id: "412F37899BCA9121"
+					item: { count: 1, id: "buildcraftrobotics:robot_station" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+	]
+}

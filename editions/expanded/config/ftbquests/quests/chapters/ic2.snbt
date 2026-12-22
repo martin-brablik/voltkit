@@ -1,0 +1,434 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ic2"
+	group: ""
+	icon: {
+		id: "ic2:macerator"
+	}
+	id: "770A99F020B261FD"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2EC451CCA5DBA84B"
+			tasks: [
+				{
+					id: "4D2BF9CDD96A56B3"
+					item: { count: 1, id: "ic2:treetap" }
+					type: "item"
+				}
+				{
+					id: "39AA4BEA68CD99BA"
+					item: { count: 1, id: "ic2:resin" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EC451CCA5DBA84B"]
+			id: "2C76A650BCE7A101"
+			tasks: [{
+				id: "0628190FA017F1E9"
+				item: { count: 1, id: "ic2:rubber" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "5F950E3470F26B5E"
+			tasks: [{
+				id: "41CF7BB8AC43D418"
+				item: { count: 1, id: "ic2:generator" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5F950E3470F26B5E"]
+			id: "05F94130C2916485"
+			tasks: [{
+				id: "7C536EB5C06F4164"
+				item: { count: 1, id: "ic2:batbox" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2C76A650BCE7A101"
+				"05F94130C2916485"
+			]
+			id: "679330E755855A3F"
+			tasks: [
+				{
+					id: "1C38FAA3EB3DA64B"
+					item: { count: 1, id: "ic2:insulated_copper_cable" }
+					type: "item"
+				}
+				{
+					id: "7C45A14113CEB456"
+					item: { count: 1, id: "ic2:circuit" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["679330E755855A3F"]
+			id: "3737611777A1B568"
+			tasks: [{
+				id: "4FB187004CA22D8B"
+				item: { count: 1, id: "ic2:macerator" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["679330E755855A3F"]
+			id: "289D0465E78BDC74"
+			tasks: [{
+				id: "2C47ACEED452D48C"
+				item: { count: 1, id: "ic2:electric_furnace" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["289D0465E78BDC74"]
+			id: "17C735A76E6DC4CC"
+			tasks: [
+				{
+					id: "3D87E564184166D1"
+					item: { count: 1, id: "ic2:compressor" }
+					type: "item"
+				}
+				{
+					id: "634920AA9A4725AF"
+					item: { count: 1, id: "ic2:extractor" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3737611777A1B568"]
+			id: "247D0F18A3DDBF84"
+			tasks: [
+				{
+					id: "113DC59ACE8912D2"
+					item: { count: 1, id: "ic2:ore_washing_plant" }
+					type: "item"
+				}
+				{
+					id: "5723A77CFF8DCA4D"
+					item: { count: 1, id: "ic2:centrifuge" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"247D0F18A3DDBF84"
+				"17C735A76E6DC4CC"
+			]
+			id: "7A0C9E9ACB9DA12C"
+			tasks: [{
+				id: "738302E743E0059A"
+				item: { count: 1, id: "ic2:mfe" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["05F94130C2916485"]
+			id: "0F89291F9B0188C2"
+			tasks: [{
+				id: "6BC0BB4A98637F54"
+				item: { count: 1, id: "ic2:solar_generator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0F89291F9B0188C2"]
+			id: "51FD7E9A27A65EEB"
+			tasks: [{
+				id: "2CB47B1B58E4DB25"
+				item: { count: 1, id: "ic2:drill" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7A0C9E9ACB9DA12C"]
+			id: "3686BDBBC7CE77DF"
+			tasks: [{
+				id: "595088CDA0BC64A3"
+				item: { count: 1, id: "ic2:advanced_circuit" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3686BDBBC7CE77DF"]
+			id: "0511D46914894484"
+			tasks: [{
+				id: "2BCBDAC8648F9E55"
+				item: { count: 1, id: "ic2:nuclear_reactor" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3686BDBBC7CE77DF"]
+			id: "4A1F0905A69D21FA"
+			tasks: [{
+				id: "0ECC428543F6D667"
+				item: { count: 1, id: "ic2:matter_generator" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["679330E755855A3F"]
+			id: "21F4CD7CB2A73C33"
+			optional: true
+			tasks: [
+				{
+					id: "24A1B89C37B6C20F"
+					item: { count: 1, id: "voltkit:eu_to_fe_converter" }
+					type: "item"
+				}
+				{
+					id: "7278514F2F7D3667"
+					item: { count: 1, id: "voltkit:fe_to_eu_converter" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["17C735A76E6DC4CC"]
+			id: "4760EF9CDFE0062A"
+			tasks: [
+				{
+					id: "5DEE06C5AE1F5253"
+					item: { count: 1, id: "ic2:recycler" }
+					type: "item"
+				}
+				{
+					id: "2CF49AF63FCB8746"
+					item: { count: 1, id: "ic2:scrap" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7A0C9E9ACB9DA12C"]
+			id: "5C78579E8A98A403"
+			tasks: [
+				{
+					id: "54D56E6D6BF11F10"
+					item: { count: 1, id: "ic2:lv_transformer" }
+					type: "item"
+				}
+				{
+					id: "2B28F3428B81DF2E"
+					item: { count: 1, id: "ic2:mfsu" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3686BDBBC7CE77DF"]
+			id: "396F9BE7C7D44732"
+			tasks: [
+				{
+					id: "0C0B64BDDB4A8E44"
+					item: { count: 1, id: "ic2:miner" }
+					type: "item"
+				}
+				{
+					id: "475A568BAA611E40"
+					item: { count: 1, id: "ic2:scanner" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3686BDBBC7CE77DF"]
+			id: "44A078E546BB4C2E"
+			tasks: [{
+				id: "5A015223E803C008"
+				item: { count: 1, id: "ic2:overclocker_upgrade" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7A0C9E9ACB9DA12C"]
+			id: "15DA5235D38DD1C3"
+			tasks: [{
+				id: "2D56CAD69F340084"
+				item: { count: 1, id: "ic2:induction_furnace" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["0F89291F9B0188C2"]
+			id: "60ED4D253F6D9478"
+			tasks: [{
+				id: "22EE16B53E830D16"
+				item: { count: 1, id: "ic2:kinetic_generator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3686BDBBC7CE77DF"]
+			id: "5DD77127B6FCC42B"
+			tasks: [{
+				id: "3CD5A69FF793E2C5"
+				item: { count: 1, id: "ic2:nano_helmet" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5DD77127B6FCC42B"]
+			id: "0BD37A701E600A02"
+			optional: true
+			tasks: [{
+				id: "0E7928C3A43EC8C0"
+				item: { count: 1, id: "ic2:quantum_chestplate" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["51FD7E9A27A65EEB"]
+			id: "276F0238D3951E4B"
+			optional: true
+			tasks: [{
+				id: "6E827EBE10BD6EBC"
+				item: { count: 1, id: "ic2:mining_laser" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0511D46914894484"]
+			id: "6FE8626692846D00"
+			optional: true
+			tasks: [
+				{
+					id: "5CF0BE09005029A7"
+					item: { count: 1, id: "ic2:reactor_chamber" }
+					type: "item"
+				}
+				{
+					id: "0D2B644F7666E1B2"
+					item: { count: 1, id: "ic2:reactor_heat_vent" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A1F0905A69D21FA"]
+			id: "45B2D7C433531B9A"
+			optional: true
+			tasks: [
+				{
+					id: "53DDF8EF188DBBE2"
+					item: { count: 1, id: "ic2:uu_scanner" }
+					type: "item"
+				}
+				{
+					id: "5248FD9403DB781A"
+					item: { count: 1, id: "ic2:replicator" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["44A078E546BB4C2E"]
+			id: "7E065E3312B9298F"
+			optional: true
+			tasks: [
+				{
+					id: "3D9FEBED5A480020"
+					item: { count: 1, id: "ic2:teleporter" }
+					type: "item"
+				}
+				{
+					id: "7B4AC4FD02040C9D"
+					item: { count: 1, id: "ic2:frequency_transmitter" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["60ED4D253F6D9478"]
+			id: "3D5F1F092B044544"
+			optional: true
+			tasks: [{
+				id: "40FA740743F8BFD2"
+				item: { count: 1, id: "advanced_solar_panels:advanced_solar_panel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0BD37A701E600A02"]
+			id: "76A7F1DC50176661"
+			optional: true
+			tasks: [{
+				id: "4252A043C8EA4358"
+				item: { count: 1, id: "gravisuite:gravi_chestplate" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.5d
+		}
+	]
+}

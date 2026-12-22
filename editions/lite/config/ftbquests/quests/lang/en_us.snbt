@@ -1,0 +1,282 @@
+{
+	"file.0000000000000001.title": "Voltkit Lite"
+	"chapter.4B2C2CAC1FDEF8A6.title": "Welcome to Voltkit Lite"
+	"chapter.4B2C2CAC1FDEF8A6.chapter_subtitle": ["A modern classic tech experience. Nothing here is required - it's just a map."]
+	"task.6C8C25FD65B4D450.title": "Got it"
+	"quest.7E4384926106FD1D.title": "Welcome to Voltkit Lite"
+	"quest.7E4384926106FD1D.quest_subtitle": "Read me first"
+	"quest.7E4384926106FD1D.quest_desc": ["Voltkit Lite is a lighter sandbox tech pack in the spirit of Tekkit: fewer mods and fewer big systems to learn. There is no required progression: build whatever you like, in any order.", "", "These quests are only a map of what the pack offers. They give no rewards and lock nothing. Every quest can be completed at any time; the lines between them are only suggestions.", "", "Open the quests any time with the Quest Book or the quest button in the top-left corner of your inventory."]
+	"task.5D9584A1CB1D165D.title": "Got it"
+	"quest.59770FD59C5E7DAC.title": "Finding Recipes"
+	"quest.59770FD59C5E7DAC.quest_subtitle": "JEI and friends"
+	"quest.59770FD59C5E7DAC.quest_desc": ["Hover an item in JEI and press R to see how it's made, or U to see what it's used for.", "Jade shows what you're looking at, and Mouse Tweaks makes moving items around much faster."]
+	"quest.218FA50EBF608689.title": "Copper and Tin"
+	"quest.218FA50EBF608689.quest_subtitle": "One source for every metal"
+	"quest.218FA50EBF608689.quest_desc": ["Every shared material has exactly one ore in the world, so caves aren't cluttered with duplicates:", "- Tin, lead, uranium, osmium and fluorite: Mekanism", "- Nickel, silver, zinc and sulfur: Railcraft", "- Apatite: Forestry", "- Rubies, sapphires and peridots: ProjectRed"]
+	"quest.61A83AA3CE4ABB17.title": "Bronze Age"
+	"quest.61A83AA3CE4ABB17.quest_subtitle": "Copper + tin"
+	"quest.61A83AA3CE4ABB17.quest_desc": ["Bronze is made from copper and tin, and many early machines and tools need it. JEI shows every way to make it."]
+	"task.3202E922878ECFCF.title": "Got it"
+	"quest.2207B82251AB8FAC.title": "One Kind of Power"
+	"quest.2207B82251AB8FAC.quest_subtitle": "Everything runs on FE"
+	"quest.2207B82251AB8FAC.quest_desc": ["Every machine in Voltkit Lite runs on the same energy, FE. Mekanism generators, Extreme Reactors, BuildCraft and Forestry engines and Railcraft steam engines can all power any machine.", "Mekanism cables and BuildCraft kinesis pipes carry it. Power enters a kinesis network through a wooden kinesis pipe - from an engine, a generator or a cable."]
+	"task.312D7652AE3700F7.title": "Got it"
+	"quest.6C5B75A5084C8FB3.title": "A World Worth Exploring"
+	"quest.6C5B75A5084C8FB3.quest_subtitle": "Continents and loot"
+	"quest.6C5B75A5084C8FB3.quest_desc": ["The world is split into continents and oceans, and every player gets their own loot from each chest."]
+	"quest.246C012FCD22D1B3.title": "Little Details"
+	"quest.246C012FCD22D1B3.quest_subtitle": "Supplementaries"
+	"quest.246C012FCD22D1B3.quest_desc": ["Jars, item shelves, sign posts, ropes and many other small blocks."]
+	"chapter.72B06CD0ED808656.title": "Mekanism"
+	"chapter.72B06CD0ED808656.chapter_subtitle": ["Modular FE machines, ore processing up to three times the output, and much more."]
+	"quest.0C3A47A682FC32F1.title": "Osmium"
+	"quest.0C3A47A682FC32F1.quest_subtitle": "Mekanism's metal"
+	"quest.0C3A47A682FC32F1.quest_desc": ["Osmium ore is common underground and goes into almost everything Mekanism makes."]
+	"quest.11AA5B7D221C3680.title": "Metallurgic Infuser"
+	"quest.11AA5B7D221C3680.quest_subtitle": "Where it all starts"
+	"quest.11AA5B7D221C3680.quest_desc": ["Infuses metals with carbon, redstone and other materials. Most Mekanism parts start here."]
+	"quest.70D8A1E120E49F94.title": "Basic Control Circuit"
+	"quest.70D8A1E120E49F94.quest_desc": ["The circuit inside most Mekanism machines."]
+	"quest.1191EDE8161AF8CF.title": "Mekanism Generators"
+	"quest.1191EDE8161AF8CF.quest_subtitle": "FE for your machines"
+	"quest.1191EDE8161AF8CF.quest_desc": ["Heat, Solar, Wind and Bio-Generators produce FE for your Mekanism machines."]
+	"quest.109B57828A495848.title": "Storing and Moving Power"
+	"quest.109B57828A495848.quest_desc": ["Energy Cubes store FE; Universal Cables carry it between machines."]
+	"quest.278F2046531E51B4.title": "Ore Doubling"
+	"quest.278F2046531E51B4.quest_subtitle": "x2"
+	"quest.278F2046531E51B4.quest_desc": ["The Enrichment Chamber turns one ore into two dusts."]
+	"quest.30238B92A393DBB2.title": "Ore Tripling"
+	"quest.30238B92A393DBB2.quest_subtitle": "x3"
+	"quest.30238B92A393DBB2.quest_desc": ["The Purification Chamber uses oxygen to turn each ore into three clumps - the best Mekanism does in Voltkit Lite."]
+	"quest.46BBAF0A8F37F999.title": "Logistical Transporters"
+	"quest.46BBAF0A8F37F999.quest_subtitle": "Moving items"
+	"quest.46BBAF0A8F37F999.quest_desc": ["Item pipes with colour coding. Add a Logistical Sorter to pull and filter items."]
+	"quest.1D8A1A74067E9E98.title": "Digital Miner"
+	"quest.1D8A1A74067E9E98.quest_subtitle": "Mining made smart"
+	"quest.1D8A1A74067E9E98.quest_desc": ["Mines a large area underground and only takes what you filter for."]
+	"quest.33D1E5B5629EE390.title": "Atomic Disassembler"
+	"quest.33D1E5B5629EE390.quest_desc": ["An energy-powered tool that mines almost anything quickly."]
+	"quest.2E3527F19D98EFFA.title": "Mekanism Tools"
+	"quest.2E3527F19D98EFFA.quest_desc": ["Paxels combine pickaxe, axe and shovel, in many materials."]
+	"quest.1691594CDFC801DA.title": "Upgrades"
+	"quest.1691594CDFC801DA.quest_desc": ["Speed and Energy Upgrades go into almost every Mekanism machine."]
+	"quest.726F9C19ABE7DE38.title": "Factories"
+	"quest.726F9C19ABE7DE38.quest_desc": ["Factories process several items side by side, and can be upgraded tier by tier."]
+	"quest.7D13CCEE09FC4042.title": "Electrolytic Separator"
+	"quest.7D13CCEE09FC4042.quest_subtitle": "Hydrogen and oxygen"
+	"quest.7D13CCEE09FC4042.quest_desc": ["Splits water into hydrogen and oxygen - needed for ore processing, jetpacks and more."]
+	"quest.35321A3480D452F5.title": "Jetpack"
+	"quest.35321A3480D452F5.quest_desc": ["Flies on hydrogen. Fill it in a Chemical Tank or a machine's output."]
+	"quest.6FBA6C5817FEBF29.title": "Tanks and Bins"
+	"quest.6FBA6C5817FEBF29.quest_desc": ["Fluid and Chemical Tanks hold liquids and gases; a Bin holds a lot of a single item."]
+	"quest.67390C1FC26C38D4.title": "Induction Matrix"
+	"quest.67390C1FC26C38D4.quest_subtitle": "Huge energy storage"
+	"quest.67390C1FC26C38D4.quest_desc": ["A multiblock battery built from Induction Casing, Cells and Providers."]
+	"quest.0529D00647AC655C.title": "QIO"
+	"quest.0529D00647AC655C.quest_subtitle": "Digital storage"
+	"quest.0529D00647AC655C.quest_desc": ["Mekanism's own digital storage: QIO Drives in a Drive Array, accessed from a Dashboard."]
+	"quest.1E58769DD2CAE884.title": "Teleportation"
+	"quest.1E58769DD2CAE884.quest_desc": ["A Teleporter in a frame of Teleporter Frames links to others on the same frequency; the Portable Teleporter goes with you."]
+	"chapter.6EABFCC64F2FEBFB.title": "BuildCraft"
+	"chapter.6EABFCC64F2FEBFB.chapter_subtitle": ["Pipes, engines and the classic Quarry."]
+	"quest.7F13F4BC2DFA67FB.title": "Wrench"
+	"quest.7F13F4BC2DFA67FB.quest_desc": ["Rotates engines and machines, and is used throughout BuildCraft."]
+	"quest.2B06C3CCC1811155.title": "Transport Pipes"
+	"quest.2B06C3CCC1811155.quest_subtitle": "Items on the move"
+	"quest.2B06C3CCC1811155.quest_desc": ["Wooden pipes pull items out of inventories when powered by an engine; stone and cobblestone pipes carry them along. Stone and cobblestone pipes don't connect to each other."]
+	"quest.518CFB3E65CA5C95.title": "Redstone Engine"
+	"quest.518CFB3E65CA5C95.quest_subtitle": "Your first power"
+	"quest.518CFB3E65CA5C95.quest_desc": ["Runs on a redstone signal and produces a small amount of FE - enough to pull items out with wooden pipes."]
+	"quest.05849644E073228C.title": "Stirling Engine"
+	"quest.05849644E073228C.quest_desc": ["Burns furnace fuel for more FE."]
+	"quest.0F97CC5AF608447C.title": "Quarry"
+	"quest.0F97CC5AF608447C.quest_subtitle": "The classic"
+	"quest.0F97CC5AF608447C.quest_desc": ["Mark out an area with Land Marks (or let it pick a default size), power it, and it digs everything down to bedrock."]
+	"quest.5096A3715BF55C89.title": "Land Marks"
+	"quest.5096A3715BF55C89.quest_desc": ["Place Land Marks to outline an area for the Quarry, Filler and Builder."]
+	"quest.3C39FDA3BF6E51DD.title": "Pump and Tank"
+	"quest.3C39FDA3BF6E51DD.quest_subtitle": "Liquids"
+	"quest.3C39FDA3BF6E51DD.quest_desc": ["The Pump draws liquids out of the world into tanks and fluid pipes."]
+	"quest.18A9DC52229A8DE4.title": "Combustion Engine"
+	"quest.18A9DC52229A8DE4.quest_subtitle": "Serious power"
+	"quest.18A9DC52229A8DE4.quest_desc": ["Runs on oil or fuel and produces a lot of FE. Keep it cooled with water."]
+	"quest.488ADAD011B1ADCF.title": "Refining Oil"
+	"quest.488ADAD011B1ADCF.quest_desc": ["Heat Exchangers and Distillers refine oil into better fuels."]
+	"quest.2B108578A8FC6CBD.title": "Filler"
+	"quest.2B108578A8FC6CBD.quest_subtitle": "Building helper"
+	"quest.2B108578A8FC6CBD.quest_desc": ["Fills, clears or shapes a marked area for you."]
+	"quest.0614E278BDEFB57D.title": "Special Pipes"
+	"quest.0614E278BDEFB57D.quest_desc": ["Iron pipes send items one way (wrench to change it), diamond pipes sort them, void pipes destroy them. JEI shows the rest."]
+	"quest.019F4CA1BD06E6AE.title": "Mining Well"
+	"quest.019F4CA1BD06E6AE.quest_desc": ["Digs straight down when powered - a simple start before the Quarry."]
+	"quest.24D5456EAD0FF868.title": "Auto Workbench"
+	"quest.24D5456EAD0FF868.quest_desc": ["Crafts automatically from the items piped into it."]
+	"quest.65D788AA6A631BCE.title": "Lasers and Assembly"
+	"quest.65D788AA6A631BCE.quest_desc": ["Lasers power the Assembly Table, which makes chipsets and gates."]
+	"quest.70EDF308E823EBDE.title": "Gates"
+	"quest.70EDF308E823EBDE.quest_subtitle": "Logic for pipes"
+	"quest.70EDF308E823EBDE.quest_desc": ["Gates attach to pipes and react to conditions - an inventory filling up, power running low - to control your machines."]
+	"quest.1D196A068626BB80.title": "Kinesis Pipes"
+	"quest.1D196A068626BB80.quest_subtitle": "Power through pipes"
+	"quest.1D196A068626BB80.quest_desc": ["Kinesis pipes carry power to any machine they touch. Power enters through a wooden kinesis pipe: put it next to an engine, a Mekanism generator or the end of a Mekanism cable."]
+	"chapter.7FB8BE18E3B2A707.title": "Storage and Logistics"
+	"chapter.7FB8BE18E3B2A707.chapter_subtitle": ["From better chests to request-based logistics."]
+	"quest.7ECE19E77A82DA1E.title": "Better Chests"
+	"quest.7ECE19E77A82DA1E.quest_desc": ["Sophisticated Storage chests and barrels can be upgraded in place and take upgrades such as stack or pickup upgrades."]
+	"quest.6EFE8C6B9498B2FF.title": "Ender Storage"
+	"quest.6EFE8C6B9498B2FF.quest_subtitle": "Across any distance"
+	"quest.6EFE8C6B9498B2FF.quest_desc": ["Ender Chests with the same colour code share their contents anywhere in the world."]
+	"quest.21716414562261BC.title": "Logistics Pipes"
+	"quest.21716414562261BC.quest_subtitle": "Request-based logistics"
+	"quest.21716414562261BC.quest_desc": ["Logistics: Automation builds a request-based network on top of pipes: provider pipes offer items, requesters ask for them and crafting pipes craft on demand.", "Power the network through a Power Junction fed from any FE source, such as Mekanism cables.", "Logistics pipes and BuildCraft item pipes connect both ways: BuildCraft pipes feed into the network, and logistics pipes treat a BuildCraft pipe like a chest, so an ItemSink module can send items into it."]
+	"quest.2E185B6F64DD00FD.title": "Requesting Items"
+	"quest.2E185B6F64DD00FD.quest_desc": ["Ask the network for any item it can provide."]
+	"quest.4F29CD8857B9ACBF.title": "Crafting on Demand"
+	"quest.4F29CD8857B9ACBF.quest_desc": ["Crafting pipes make items when something requests them."]
+	"quest.1DE9C30B52C46B22.title": "Storage Upgrades"
+	"quest.1DE9C30B52C46B22.quest_desc": ["Stack Upgrades let a chest or barrel hold many times more per slot."]
+	"quest.3B4E9152C9C1E609.title": "Storage Controller"
+	"quest.3B4E9152C9C1E609.quest_desc": ["Links nearby Sophisticated Storage chests and barrels into one searchable inventory."]
+	"quest.63546356D4AD52AC.title": "Powering the Network"
+	"quest.63546356D4AD52AC.quest_desc": ["A Power Junction feeds FE from any source into the logistics network."]
+	"quest.0858524097C4F085.title": "Chassis and Modules"
+	"quest.0858524097C4F085.quest_desc": ["Chassis pipes hold modules: ItemSink modules pull items in, provider and supplier modules send them out."]
+	"chapter.037325AEBEAC7F39.title": "Railcraft"
+	"chapter.037325AEBEAC7F39.chapter_subtitle": ["Railways, steam and heavy industry."]
+	"quest.6CFC1BD9B5BC3381.title": "Crowbar"
+	"quest.6CFC1BD9B5BC3381.quest_desc": ["Links carts, rotates tracks and is the basic Railcraft tool."]
+	"quest.7FDCB2BC1531AE0A.title": "Tracks"
+	"quest.7FDCB2BC1531AE0A.quest_subtitle": "Better railways"
+	"quest.7FDCB2BC1531AE0A.quest_desc": ["Railcraft tracks are made from rails and ties. JEI shows the many kinds of track."]
+	"quest.5A927594431FF3B0.title": "Coke Oven"
+	"quest.5A927594431FF3B0.quest_desc": ["A 3x3x3 of Coke Oven Bricks turns coal into Coal Coke and creosote."]
+	"quest.2D7D716F357DF5C4.title": "Blast Furnace"
+	"quest.2D7D716F357DF5C4.quest_subtitle": "Steel"
+	"quest.2D7D716F357DF5C4.quest_desc": ["A Blast Furnace multiblock turns iron into steel, using coal coke as fuel."]
+	"quest.67730B1C72D27C94.title": "Rolling Machine"
+	"quest.67730B1C72D27C94.quest_desc": ["Makes plates, rails and other parts."]
+	"quest.27CF0FA968DF8458.title": "Steam Boilers"
+	"quest.27CF0FA968DF8458.quest_desc": ["A firebox under boiler tanks makes steam for your industry."]
+	"quest.74A6D089D6BE6230.title": "Steam Locomotive"
+	"quest.74A6D089D6BE6230.quest_subtitle": "All aboard"
+	"quest.74A6D089D6BE6230.quest_desc": ["Pulls whole trains of carts. Feed it water and fuel."]
+	"quest.1BD26D5E9D64F29D.title": "Cargo"
+	"quest.1BD26D5E9D64F29D.quest_subtitle": "Loading and unloading"
+	"quest.1BD26D5E9D64F29D.quest_desc": ["Item and fluid loaders fill and empty carts automatically."]
+	"quest.2D879C3594AE2CB3.title": "Signals"
+	"quest.2D879C3594AE2CB3.quest_desc": ["Block signals keep trains from running into each other."]
+	"quest.252EC2AD2BFBC0E1.title": "Tunnel Bore"
+	"quest.252EC2AD2BFBC0E1.quest_desc": ["Digs tunnels and lays track as it goes."]
+	"quest.409F7AABAE8399B2.title": "Track Kits"
+	"quest.409F7AABAE8399B2.quest_desc": ["Turn plain track into boosters, detectors, junctions, loaders' tracks and more."]
+	"quest.3E732D7F2DE61B73.title": "High Speed Rail"
+	"quest.3E732D7F2DE61B73.quest_desc": ["High speed track lets carts go much faster - on straight lines with gentle curves."]
+	"quest.1D6B33579C843B49.title": "Worldspike"
+	"quest.1D6B33579C843B49.quest_desc": ["Keeps chunks loaded so your railway and machines keep running while you're away."]
+	"quest.7ACA93AD6FBE6280.title": "Fluid Cargo"
+	"quest.7ACA93AD6FBE6280.quest_desc": ["Tank carts with Fluid Loaders and Unloaders move liquids by rail."]
+	"quest.5A743CD1AFAEB294.title": "Signal Boxes"
+	"quest.5A743CD1AFAEB294.quest_desc": ["Signal boxes control and read signals with redstone, for real interlocking."]
+	"quest.6F493973C0EC2837.title": "Crusher"
+	"quest.6F493973C0EC2837.quest_desc": ["A multiblock that crushes ores and stone."]
+	"quest.4A56A2F87491D831.title": "Steam Turbine"
+	"quest.4A56A2F87491D831.quest_desc": ["A multiblock that turns steam from your boilers into power."]
+	"quest.62079E2DC961F5B6.title": "Electric Railway"
+	"quest.62079E2DC961F5B6.quest_desc": ["Electric track and the Electric Locomotive run on Railcraft's charge network."]
+	"chapter.3646BE1AFD50C1FC.title": "ProjectRed and Redstone"
+	"chapter.3646BE1AFD50C1FC.chapter_subtitle": ["Wires, logic gates, lamps and gems."]
+	"quest.2C18E0FEBA2FD039.title": "Gems"
+	"quest.2C18E0FEBA2FD039.quest_subtitle": "Like RedPower"
+	"quest.2C18E0FEBA2FD039.quest_desc": ["Rubies, sapphires and peridots generate deep underground, between Y 0 and 47 - just like RedPower in Tekkit Classic."]
+	"quest.42A6B65CCD5C3BED.title": "Red Alloy"
+	"quest.42A6B65CCD5C3BED.quest_desc": ["Red alloy is the base of ProjectRed's wiring and logic."]
+	"quest.45F935359B1990C0.title": "Wires"
+	"quest.45F935359B1990C0.quest_desc": ["Red alloy wire runs along any face of a block. Insulated wires carry separate signals side by side."]
+	"quest.656F0AE555CFAA48.title": "Bundled Cable"
+	"quest.656F0AE555CFAA48.quest_subtitle": "16 signals in one"
+	"quest.656F0AE555CFAA48.quest_desc": ["One cable carrying sixteen coloured signals."]
+	"quest.2FE290CCFBDB2402.title": "Logic Gates"
+	"quest.2FE290CCFBDB2402.quest_desc": ["Timers, counters, latches and other gates that fit on a single block."]
+	"quest.3737D3BF61358AC9.title": "Illumar Lamps"
+	"quest.3737D3BF61358AC9.quest_desc": ["Coloured lamps that light up with redstone."]
+	"quest.3C0AB648FA6104D1.title": "Backpacks"
+	"quest.3C0AB648FA6104D1.quest_desc": ["Extra storage you can carry around."]
+	"chapter.3B3A1CB6E8D829B8.title": "Farming"
+	"chapter.3B3A1CB6E8D829B8.chapter_subtitle": ["Bees, trees and automatic farms. All optional - vanilla food is all you need."]
+	"quest.2462EF4F20CF4AE0.title": "Bees"
+	"quest.2462EF4F20CF4AE0.quest_subtitle": "Catching your first bee"
+	"quest.2462EF4F20CF4AE0.quest_desc": ["Find beehives in the wild and catch bees with a Scoop."]
+	"quest.31C5DE5F7E9CD046.title": "Apiary"
+	"quest.31C5DE5F7E9CD046.quest_subtitle": "Bee breeding"
+	"quest.31C5DE5F7E9CD046.quest_desc": ["Keep bees in an Apiary for combs, honey and new species."]
+	"quest.0A5F751D1B22389F.title": "Genetics"
+	"quest.0A5F751D1B22389F.quest_desc": ["The Analyzer shows what a bee, tree or butterfly carries in its genes."]
+	"quest.498F74586A6E21B4.title": "Apatite"
+	"quest.498F74586A6E21B4.quest_subtitle": "Fertilizer"
+	"quest.498F74586A6E21B4.quest_desc": ["Apatite makes fertilizer for crops and Forestry farms."]
+	"quest.479CCAB28A9984B9.title": "Forestry Machines"
+	"quest.479CCAB28A9984B9.quest_desc": ["The Carpenter, Squeezer and other Forestry machines turn your harvest into useful products."]
+	"task.45098029B1AF11E7.title": "Got it"
+	"quest.5EE63EF249C6CDB7.title": "Multifarms"
+	"quest.5EE63EF249C6CDB7.quest_subtitle": "Automatic farming"
+	"quest.5EE63EF249C6CDB7.quest_desc": ["Build a multiblock farm that plants and harvests on its own."]
+	"quest.2C3DC14EF0BCCB6B.title": "Frames"
+	"quest.2C3DC14EF0BCCB6B.quest_desc": ["Frames in an Apiary boost production."]
+	"quest.7266D51D6195C8D7.title": "Alveary"
+	"quest.7266D51D6195C8D7.quest_desc": ["A large multiblock bee house that bees work much harder in."]
+	"quest.58F3EA989E400CEC.title": "Biomass and Ethanol"
+	"quest.58F3EA989E400CEC.quest_desc": ["The Fermenter makes biomass from plants; the Still turns it into ethanol fuel."]
+	"quest.7F3AAA720151611B.title": "Backpacks"
+	"quest.7F3AAA720151611B.quest_desc": ["Forestry backpacks pick up the right kind of items for you while you work."]
+	"chapter.31C5C38E14AA22CF.title": "Equivalent Exchange"
+	"chapter.31C5C38E14AA22CF.chapter_subtitle": ["Turn matter into EMC and back again."]
+	"quest.6FFBA6B9DCCCB536.title": "Philosopher's Stone"
+	"quest.6FFBA6B9DCCCB536.quest_desc": ["Transmutes blocks in the world and works as a portable crafting tool."]
+	"quest.554CA4FC940AC3B1.title": "Transmutation"
+	"quest.554CA4FC940AC3B1.quest_desc": ["Burn items in the Transmutation Table to learn them and store their EMC, then create any learned item from EMC."]
+	"quest.2FB51E96CDB37671.title": "Energy Collector"
+	"quest.2FB51E96CDB37671.quest_subtitle": "EMC from light"
+	"quest.2FB51E96CDB37671.quest_desc": ["Slowly gathers EMC from light."]
+	"quest.027A06968A26CA2D.title": "Energy Condenser"
+	"quest.027A06968A26CA2D.quest_desc": ["Duplicates an item using EMC."]
+	"quest.226F2536187E1976.title": "Klein Star"
+	"quest.226F2536187E1976.quest_desc": ["A battery for EMC."]
+	"quest.7B651A9CB1B83DF2.title": "Dark Matter"
+	"quest.7B651A9CB1B83DF2.quest_desc": ["The start of powerful tools and armour."]
+	"quest.3C70B55EEFC35923.title": "Red Matter"
+	"quest.3C70B55EEFC35923.quest_desc": ["Even more powerful than Dark Matter."]
+	"quest.41CDDE84A64AD5DB.title": "Alchemical Storage"
+	"quest.41CDDE84A64AD5DB.quest_desc": ["Alchemical Chests and Bags hold a lot of items; bags of the same colour share their contents."]
+	"quest.2CE65835C13051BD.title": "Alchemical Fuels"
+	"quest.2CE65835C13051BD.quest_desc": ["Coal can be upgraded into far stronger fuels with the Philosopher's Stone."]
+	"quest.47E339C9AD630EC6.title": "Anti-Matter Relay"
+	"quest.47E339C9AD630EC6.quest_desc": ["Gathers EMC from collectors and charges Klein Stars."]
+	"quest.151AC9E6357DB517.title": "Better Collectors"
+	"quest.151AC9E6357DB517.quest_desc": ["Higher-tier collectors gather EMC much faster."]
+	"quest.114E757769E0F644.title": "Dark Matter Tools"
+	"quest.114E757769E0F644.quest_desc": ["Fast tools that never break and can mine large areas."]
+	"quest.60104840FF319AFA.title": "Red Matter Gear"
+	"quest.60104840FF319AFA.quest_desc": ["The strongest tools and armour ProjectE has."]
+	"quest.740976B9B6740496.title": "Rings and Amulets"
+	"quest.740976B9B6740496.quest_desc": ["Flight, an item magnet and other powers - they run on EMC."]
+	"chapter.4DF7043D11D67DDB.title": "Extreme Reactors"
+	"chapter.4DF7043D11D67DDB.chapter_subtitle": ["Nuclear power made simple: reactors and turbines for FE."]
+	"quest.6BCA71DB1DEA03D9.title": "Reactor Casing"
+	"quest.6BCA71DB1DEA03D9.quest_desc": ["A reactor is a box of Reactor Casing with fuel rods inside."]
+	"quest.5E3CC3F74EFA6A94.title": "Fuel Rods"
+	"quest.5E3CC3F74EFA6A94.quest_subtitle": "Uranium"
+	"quest.5E3CC3F74EFA6A94.quest_desc": ["Fuel rods burn uranium ingots - mine Mekanism's uranium ore."]
+	"quest.29EB6554E05D19C8.title": "Reactor Controller"
+	"quest.29EB6554E05D19C8.quest_desc": ["Every reactor needs one controller on its side."]
+	"quest.424058039C140BF3.title": "Power Tap"
+	"quest.424058039C140BF3.quest_desc": ["Takes FE out of a passively cooled reactor."]
+	"quest.6E90ABE44D704F3B.title": "Turbines"
+	"quest.6E90ABE44D704F3B.quest_subtitle": "Steam into power"
+	"quest.6E90ABE44D704F3B.quest_desc": ["An actively cooled reactor makes steam; a turbine turns it into much more FE."]
+	"quest.72ED2D7CE1A6E151.title": "Spent Fuel"
+	"quest.72ED2D7CE1A6E151.quest_desc": ["Burned fuel turns into Cyanite. Take it out through an Access Port - turbine parts are made from it."]
+	"quest.7B8152FF161446C6.title": "Reinforced Reactor"
+	"quest.7B8152FF161446C6.quest_desc": ["Reinforced parts allow much bigger, more powerful reactors."]
+	"quest.52AD75A5242B9DA8.title": "Turbine Rotor"
+	"quest.52AD75A5242B9DA8.quest_desc": ["A turbine needs a rotor: a bearing, a shaft and blades."]
+}

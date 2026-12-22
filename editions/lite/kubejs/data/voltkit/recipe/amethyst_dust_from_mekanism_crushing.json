@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "count": 1,
+    "item": "minecraft:amethyst_shard"
+  },
+  "output": {
+    "count": 1,
+    "id": "logistics:core/amethyst_dust"
+  }
+}

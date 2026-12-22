@@ -1,0 +1,152 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "foregoing"
+	group: ""
+	icon: {
+		id: "industrialforegoing:latex_processing_unit"
+	}
+	id: "3053771B9D3FA094"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5976CC7F49E5F935"
+			tasks: [{
+				id: "3059F791CB614401"
+				item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5976CC7F49E5F935"]
+			id: "0E7401CFBF3DA3C5"
+			tasks: [{
+				id: "18EDF082A91B42D7"
+				item: { count: 1, id: "industrialforegoing:pitiful_generator" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5976CC7F49E5F935"]
+			id: "535B8360B4231CC4"
+			tasks: [{
+				id: "6FE5C2F8E0E437E5"
+				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["535B8360B4231CC4"]
+			id: "40844DC490261A17"
+			tasks: [
+				{
+					id: "3ACD111F449FA3E7"
+					item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+					type: "item"
+				}
+				{
+					id: "509293F51245B8B5"
+					item: { count: 1, id: "industrialforegoing:dryrubber" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["40844DC490261A17"]
+			id: "1C3A16F8424404BC"
+			tasks: [{
+				id: "6946C6EDEF277BA7"
+				item: { count: 1, id: "industrialforegoing:plastic" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0E7401CFBF3DA3C5"
+				"1C3A16F8424404BC"
+			]
+			id: "43876D60F67EEC4B"
+			tasks: [
+				{
+					id: "07562E440C0D9C2A"
+					item: { count: 1, id: "industrialforegoing:plant_sower" }
+					type: "item"
+				}
+				{
+					id: "379C436256B6F15A"
+					item: { count: 1, id: "industrialforegoing:plant_gatherer" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["43876D60F67EEC4B"]
+			id: "76897F6968B9AA24"
+			optional: true
+			tasks: [{
+				id: "617B5F6938F16E40"
+				item: { count: 1, id: "industrialforegoing:mob_crusher" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C3A16F8424404BC"]
+			id: "5BC8FD0F64387517"
+			optional: true
+			tasks: [
+				{
+					id: "163F160292FE807D"
+					item: { count: 1, id: "industrialforegoing:laser_drill" }
+					type: "item"
+				}
+				{
+					id: "7AF706A4F643C7B8"
+					item: { count: 1, id: "industrialforegoing:ore_laser_base" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5BC8FD0F64387517"]
+			id: "370DEBDE57D54FA9"
+			optional: true
+			tasks: [{
+				id: "06AD0240C0180414"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["370DEBDE57D54FA9"]
+			id: "15F7FA3178C22C29"
+			optional: true
+			tasks: [{
+				id: "325CC1468806AA53"
+				item: { components: { "industrialforegoing:infinity_can_charge": 1b, "industrialforegoing:infinity_item_power": 0L, "industrialforegoing:infinity_item_selected_tier": "poor", "industrialforegoing:infinity_item_special": 0b }, count: 1, id: "industrialforegoing:infinity_drill" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+  "basic": 30,
+  "conductive": 60,
+  "resonant": 120,
+  "deep": 240
+}

@@ -1,0 +1,182 @@
+{
+	id: "3B3A1CB6E8D829B8"
+	group: ""
+	order_index: 6
+	filename: "farming"
+	icon: {
+		id: "forestry:apiary"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "2462EF4F20CF4AE0"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "04EC784B87B654A0"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:scoop"
+					}
+				}
+			]
+		}
+		{
+			id: "31C5DE5F7E9CD046"
+			x: 1.5d
+			y: 0.0d
+			dependencies: ["2462EF4F20CF4AE0"]
+			tasks: [
+				{
+					id: "504AA105FF7E6542"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:apiary"
+					}
+				}
+			]
+		}
+		{
+			id: "0A5F751D1B22389F"
+			x: 3.0d
+			y: 0.0d
+			dependencies: ["31C5DE5F7E9CD046"]
+			tasks: [
+				{
+					id: "561CBBB8517D41AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:analyzer"
+					}
+				}
+			]
+		}
+		{
+			id: "498F74586A6E21B4"
+			x: 0.0d
+			y: 1.5d
+			tasks: [
+				{
+					id: "364700E4D832BF2C"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:apatite"
+					}
+				}
+			]
+		}
+		{
+			id: "479CCAB28A9984B9"
+			x: 1.5d
+			y: 1.5d
+			dependencies: ["498F74586A6E21B4"]
+			tasks: [
+				{
+					id: "5E3F484FE55931D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:carpenter"
+					}
+				}
+			]
+		}
+		{
+			id: "5EE63EF249C6CDB7"
+			x: 3.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:wheat"
+			}
+			dependencies: ["479CCAB28A9984B9"]
+			tasks: [
+				{
+					id: "45098029B1AF11E7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "2C3DC14EF0BCCB6B"
+			x: 3.0d
+			y: -1.5d
+			dependencies: ["31C5DE5F7E9CD046"]
+			tasks: [
+				{
+					id: "588FD673C315B636"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:impregnated_frame"
+					}
+				}
+			]
+		}
+		{
+			id: "7266D51D6195C8D7"
+			x: 4.5d
+			y: 0.0d
+			optional: true
+			dependencies: ["0A5F751D1B22389F"]
+			tasks: [
+				{
+					id: "75AE6B0202B7090C"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:alveary_block"
+					}
+				}
+			]
+		}
+		{
+			id: "58F3EA989E400CEC"
+			x: 1.5d
+			y: 3.0d
+			dependencies: ["479CCAB28A9984B9"]
+			tasks: [
+				{
+					id: "2E80097FE18FAA9E"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:fermenter"
+					}
+				}
+				{
+					id: "66D0F8A2DC8BF683"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:still"
+					}
+				}
+			]
+		}
+		{
+			id: "7F3AAA720151611B"
+			x: 0.0d
+			y: -1.5d
+			optional: true
+			dependencies: ["2462EF4F20CF4AE0"]
+			tasks: [
+				{
+					id: "0E03E2939BD675CC"
+					type: "item"
+					item: {
+						count: 1
+						id: "forestry:miner_backpack"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

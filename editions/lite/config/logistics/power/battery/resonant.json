@@ -1,0 +1,5 @@
+{
+  "capacity": 1600000,
+  "max_io": 4000,
+  "output_per_side": 800
+}

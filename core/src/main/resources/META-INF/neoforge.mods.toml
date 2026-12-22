@@ -1,0 +1,58 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "voltkit"
+version = "1.5.4"
+displayName = "Voltkit Core"
+authors = "Voltkit"
+description = '''
+Deliberate tweaks for the Voltkit modpack.
+Keeps IndustrialCraft 2 (EU) separate from Forge Energy (FE): IC2 machines, cables and
+electric items no longer accept, emit or charge FE. IC2's own AE2 integration is kept.
+Two converter blocks link the systems selectively: EU to FE Converter and FE to EU Converter (LV, 1 EU = 4 FE).
+Connects Logistics pipes with BuildCraft pipes and machines in both directions.
+Fixes Logistics Suppliers seeing endless room, ordering one free slot for several items and re-ordering refused deliveries.
+Keeps Continuity away from FramedBlocks models (fixes broken double blocks in JEI).
+Fixes the BuildCraft Pipe Pulsar item turning invisible after a game start.
+With BuildCraft's FE conversion on (Voltkit Lite), wooden kinesis pipes also take FE and Jade shows BuildCraft energy in FE.
+'''
+
+[[mixins]]
+config = "voltkit.mixins.json"
+
+[[dependencies.voltkit]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.voltkit]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.voltkit]]
+modId = "ic2"
+type = "optional"
+versionRange = "[1.4.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.voltkit]]
+modId = "buildcrafttransport"
+type = "optional"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.voltkit]]
+modId = "logistics"
+type = "optional"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"

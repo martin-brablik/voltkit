@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "bno:soul_aluminum_ore",
+    "bno:soul_coal_ore",
+    "bno:soul_copper_ore",
+    "bno:soul_diamond_ore",
+    "bno:soul_emerald_ore",
+    "bno:soul_iron_ore",
+    "bno:soul_lapis_ore",
+    "bno:soul_lead_ore",
+    "bno:soul_nickel_ore",
+    "bno:soul_osmium_ore",
+    "bno:soul_redstone_ore",
+    "bno:soul_silver_ore",
+    "bno:soul_tin_ore",
+    "bno:soul_uranium_ore",
+    "bno:soul_zinc_ore"
+  ]
+}

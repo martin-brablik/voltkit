@@ -1,0 +1,103 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: ""
+	icon: {
+		id: "minecraft:lightning_rod"
+	}
+	id: "4B2C2CAC1FDEF8A6"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "7E4384926106FD1D"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "6C8C25FD65B4D450"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E4384926106FD1D"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "59770FD59C5E7DAC"
+			tasks: [{
+				id: "5D9584A1CB1D165D"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7E4384926106FD1D"]
+			id: "218FA50EBF608689"
+			tasks: [{
+				id: "1B6DFDC43E8337D4"
+				item: { count: 1, id: "ic2:tin_ingot" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["218FA50EBF608689"]
+			id: "61A83AA3CE4ABB17"
+			tasks: [{
+				id: "7D560D728E01E0BF"
+				item: { count: 1, id: "ic2:bronze_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E4384926106FD1D"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "79B81615D4ECE7D4"
+			tasks: [{
+				id: "6F7A602682F14163"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E4384926106FD1D"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "2207B82251AB8FAC"
+			tasks: [{
+				id: "3202E922878ECFCF"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7E4384926106FD1D"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "6C5B75A5084C8FB3"
+			tasks: [{
+				id: "312D7652AE3700F7"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+	]
+}

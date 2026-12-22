@@ -1,0 +1,17 @@
+{
+  "replace": true,
+  "values": [
+    "railcraft:steel_gear",
+    "buildcraftcore:gears/gear_iron",
+    "railcraft:tin_gear",
+    "buildcraftcore:gears/gear_gold",
+    "railcraft:lead_gear",
+    "railcraft:zinc_gear",
+    "railcraft:brass_gear",
+    "railcraft:invar_gear",
+    "railcraft:bronze_gear",
+    "railcraft:copper_gear",
+    "railcraft:nickel_gear",
+    "railcraft:silver_gear"
+  ]
+}

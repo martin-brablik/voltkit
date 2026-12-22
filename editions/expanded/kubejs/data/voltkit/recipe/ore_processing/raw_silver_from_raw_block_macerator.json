@@ -1,0 +1,10 @@
+{
+  "type": "ic2:macerator",
+  "ingredient": {
+    "tag": "c:storage_blocks/raw_silver"
+  },
+  "result": {
+    "item": "railcraft:silver_raw",
+    "count": 9
+  }
+}

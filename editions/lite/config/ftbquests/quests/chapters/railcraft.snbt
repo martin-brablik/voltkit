@@ -1,0 +1,386 @@
+{
+	id: "037325AEBEAC7F39"
+	group: ""
+	order_index: 4
+	filename: "railcraft"
+	icon: {
+		id: "railcraft:steam_locomotive"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "6CFC1BD9B5BC3381"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "35402021512E3429"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:iron_crowbar"
+					}
+				}
+			]
+		}
+		{
+			id: "7FDCB2BC1531AE0A"
+			x: 1.5d
+			y: 0.0d
+			dependencies: ["6CFC1BD9B5BC3381"]
+			tasks: [
+				{
+					id: "73408D16F758C5CF"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:standard_rail"
+					}
+				}
+				{
+					id: "13C95D9E36B0C244"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:wooden_tie"
+					}
+				}
+			]
+		}
+		{
+			id: "5A927594431FF3B0"
+			x: 0.0d
+			y: 1.5d
+			tasks: [
+				{
+					id: "03E27CF7C7897E9D"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:coke_oven_bricks"
+					}
+				}
+				{
+					id: "2EF7674377781143"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:coal_coke"
+					}
+				}
+			]
+		}
+		{
+			id: "2D7D716F357DF5C4"
+			x: 1.5d
+			y: 1.5d
+			dependencies: ["5A927594431FF3B0"]
+			tasks: [
+				{
+					id: "4EE60EEF38F12B8B"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:blast_furnace_bricks"
+					}
+				}
+				{
+					id: "3868C9CD94F1C68A"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:steel_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "67730B1C72D27C94"
+			x: 3.0d
+			y: 1.5d
+			dependencies: ["2D7D716F357DF5C4"]
+			tasks: [
+				{
+					id: "1B8FF9D9BD3FE519"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:manual_rolling_machine"
+					}
+				}
+			]
+		}
+		{
+			id: "27CF0FA968DF8458"
+			x: 4.5d
+			y: 1.5d
+			dependencies: ["67730B1C72D27C94"]
+			tasks: [
+				{
+					id: "514044BF80AF1E4E"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:solid_fueled_firebox"
+					}
+				}
+				{
+					id: "733BE2DC1D576820"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:low_pressure_steam_boiler_tank"
+					}
+				}
+			]
+		}
+		{
+			id: "74A6D089D6BE6230"
+			x: 3.0d
+			y: 0.0d
+			dependencies: ["7FDCB2BC1531AE0A", "67730B1C72D27C94"]
+			tasks: [
+				{
+					id: "0E692A99E8084762"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:steam_locomotive"
+					}
+				}
+			]
+		}
+		{
+			id: "1BD26D5E9D64F29D"
+			x: 4.5d
+			y: 0.0d
+			dependencies: ["74A6D089D6BE6230"]
+			tasks: [
+				{
+					id: "32E9FA5D7E723260"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:item_loader"
+					}
+				}
+				{
+					id: "689FD3878116E590"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:item_unloader"
+					}
+				}
+			]
+		}
+		{
+			id: "2D879C3594AE2CB3"
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["1BD26D5E9D64F29D"]
+			tasks: [
+				{
+					id: "3ED59C3DC855920A"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:block_signal"
+					}
+				}
+				{
+					id: "7F8438C079E45718"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:signal_tuner"
+					}
+				}
+			]
+		}
+		{
+			id: "252EC2AD2BFBC0E1"
+			x: 6.0d
+			y: 1.5d
+			dependencies: ["27CF0FA968DF8458", "74A6D089D6BE6230"]
+			tasks: [
+				{
+					id: "61543C8A8B954CAA"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:tunnel_bore"
+					}
+				}
+			]
+		}
+		{
+			id: "409F7AABAE8399B2"
+			x: 1.5d
+			y: -1.5d
+			dependencies: ["7FDCB2BC1531AE0A"]
+			tasks: [
+				{
+					id: "157E872A3F53274C"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:booster_track_kit"
+					}
+				}
+				{
+					id: "5BABC0F5ED54C59D"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:detector_track_kit"
+					}
+				}
+			]
+		}
+		{
+			id: "3E732D7F2DE61B73"
+			x: 3.0d
+			y: -1.5d
+			optional: true
+			dependencies: ["409F7AABAE8399B2"]
+			tasks: [
+				{
+					id: "135523D96EAEF875"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:high_speed_track"
+					}
+				}
+			]
+		}
+		{
+			id: "1D6B33579C843B49"
+			x: 0.0d
+			y: -1.5d
+			optional: true
+			dependencies: ["6CFC1BD9B5BC3381"]
+			tasks: [
+				{
+					id: "3ADCE60678D268C6"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:world_spike"
+					}
+				}
+			]
+		}
+		{
+			id: "7ACA93AD6FBE6280"
+			x: 6.0d
+			y: -1.5d
+			dependencies: ["1BD26D5E9D64F29D"]
+			tasks: [
+				{
+					id: "64F6AE96B1DF1A48"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:tank_minecart"
+					}
+				}
+				{
+					id: "0E95157B4B9669D2"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:fluid_loader"
+					}
+				}
+			]
+		}
+		{
+			id: "5A743CD1AFAEB294"
+			x: 7.5d
+			y: 0.0d
+			optional: true
+			dependencies: ["2D879C3594AE2CB3"]
+			tasks: [
+				{
+					id: "19403C5FEF743D9F"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:signal_controller_box"
+					}
+				}
+				{
+					id: "3D95D2D198676B34"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:signal_receiver_box"
+					}
+				}
+			]
+		}
+		{
+			id: "6F493973C0EC2837"
+			x: 3.0d
+			y: 3.0d
+			dependencies: ["2D7D716F357DF5C4"]
+			tasks: [
+				{
+					id: "7DBF710C33DA7F49"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:crusher"
+					}
+				}
+			]
+		}
+		{
+			id: "4A56A2F87491D831"
+			x: 6.0d
+			y: 3.0d
+			optional: true
+			dependencies: ["27CF0FA968DF8458"]
+			tasks: [
+				{
+					id: "3CA94D6E2F041F93"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:steam_turbine"
+					}
+				}
+			]
+		}
+		{
+			id: "62079E2DC961F5B6"
+			x: 7.5d
+			y: 3.0d
+			optional: true
+			dependencies: ["4A56A2F87491D831"]
+			tasks: [
+				{
+					id: "70FC6AF132566D67"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:electric_track"
+					}
+				}
+				{
+					id: "1C1493798D9C5070"
+					type: "item"
+					item: {
+						count: 1
+						id: "railcraft:electric_locomotive"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

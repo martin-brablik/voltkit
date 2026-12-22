@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "ingredient": [
+    {
+      "item": "industrialforegoing:dryrubber"
+    },
+    {
+      "item": "ic2:rubber"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialforegoing:plastic"
+  }
+}

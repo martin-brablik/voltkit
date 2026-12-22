@@ -1,0 +1,151 @@
+{
+	id: "4DF7043D11D67DDB"
+	group: ""
+	order_index: 8
+	filename: "reactors"
+	icon: {
+		id: "bigreactors:basic_reactorcontroller"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "6BCA71DB1DEA03D9"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "3410D598546827AF"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorcasing"
+					}
+				}
+			]
+		}
+		{
+			id: "5E3CC3F74EFA6A94"
+			x: 1.5d
+			y: 0.0d
+			dependencies: ["6BCA71DB1DEA03D9"]
+			tasks: [
+				{
+					id: "583E0F87D73E5124"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorfuelrod"
+					}
+				}
+			]
+		}
+		{
+			id: "29EB6554E05D19C8"
+			x: 3.0d
+			y: 0.0d
+			dependencies: ["5E3CC3F74EFA6A94"]
+			tasks: [
+				{
+					id: "5035A4731F3D343C"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorcontroller"
+					}
+				}
+			]
+		}
+		{
+			id: "424058039C140BF3"
+			x: 4.5d
+			y: 0.0d
+			dependencies: ["29EB6554E05D19C8"]
+			tasks: [
+				{
+					id: "66A63E93C549E3AA"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_reactorpowertapfe_passive"
+					}
+				}
+			]
+		}
+		{
+			id: "6E90ABE44D704F3B"
+			x: 4.5d
+			y: 1.5d
+			dependencies: ["29EB6554E05D19C8"]
+			tasks: [
+				{
+					id: "3CCACE2A54B520F1"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinecontroller"
+					}
+				}
+			]
+		}
+		{
+			id: "72ED2D7CE1A6E151"
+			x: 3.0d
+			y: -1.5d
+			dependencies: ["29EB6554E05D19C8"]
+			tasks: [
+				{
+					id: "7F002134F1102755"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:cyanite_ingot"
+					}
+				}
+			]
+		}
+		{
+			id: "7B8152FF161446C6"
+			x: 6.0d
+			y: 0.0d
+			optional: true
+			dependencies: ["424058039C140BF3"]
+			tasks: [
+				{
+					id: "1AEFFED51C58621E"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:reinforced_reactorcontroller"
+					}
+				}
+			]
+		}
+		{
+			id: "52AD75A5242B9DA8"
+			x: 6.0d
+			y: 1.5d
+			dependencies: ["6E90ABE44D704F3B"]
+			tasks: [
+				{
+					id: "04DC8EB093977AE8"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinerotorshaft"
+					}
+				}
+				{
+					id: "3B12EA3B7C405C85"
+					type: "item"
+					item: {
+						count: 1
+						id: "bigreactors:basic_turbinerotorblade"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

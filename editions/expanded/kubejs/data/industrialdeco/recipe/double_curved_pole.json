@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "industrialdeco:curved_pole"
+    },
+    {
+      "item": "industrialdeco:curved_pole"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "industrialdeco:double_curved_pole"
+  }
+}

@@ -1,0 +1,170 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = true
+  is_enabled = true
+  widget_identifier_revision = 2
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = voltkit_title_bg
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/voltkit_background.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+element {
+  element_type = image
+  instance_identifier = voltkit_side_panel
+  source = [source:local]/config/fancymenu/assets/voltkit_side_panel.png
+  anchor_point = top-left
+  x = 0
+  y = 0
+  width = 270
+  height = 16
+  stretch_y = true
+}
+
+element {
+  element_type = image
+  instance_identifier = voltkit_logo
+  source = [source:local]/config/fancymenu/assets/voltkit_logo_gui.png
+  anchor_point = top-left
+  x = 20
+  y = 14
+  width = 250
+  height = 55
+}
+
+element {
+  element_type = image
+  instance_identifier = voltkit_expanded_badge
+  source = [source:local]/config/fancymenu/assets/voltkit_expanded_badge_gui.png
+  anchor_point = top-left
+  x = 146
+  y = 54
+  width = 116
+  height = 20
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = voltkit_slogan
+  source_mode = direct
+  source = A Modern Classic Tech Experience
+  markdown_look = classic
+  scale = 1.0
+  markdown_style_text_shadow = true
+  markdown_style_text_color = #F2C29B
+  user_scrolling = false
+  anchor_point = top-left
+  x = 22
+  y = 72
+  width = 250
+  height = 10
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  anchor_point = top-left
+  x = 20
+  y = 90
+  width = 160
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  anchor_point = top-left
+  x = 20
+  y = 114
+  width = 160
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  anchor_point = top-left
+  x = 20
+  y = 138
+  width = 160
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  anchor_point = top-left
+  x = 20
+  y = 162
+  width = 114
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  anchor_point = top-left
+  x = 138
+  y = 162
+  width = 20
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  anchor_point = top-left
+  x = 160
+  y = 162
+  width = 20
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  anchor_point = top-left
+  x = 20
+  y = 186
+  width = 160
+  height = 20
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+}
+

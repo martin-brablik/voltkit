@@ -1,0 +1,7 @@
+{
+  "max_speed": 0.16,
+  "min_speed": 0.02,
+  "acceleration": 0.005,
+  "drag": 0.005,
+  "inject_speed": 0.2
+}

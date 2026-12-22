@@ -1,0 +1,124 @@
+{
+	id: "4B2C2CAC1FDEF8A6"
+	group: ""
+	order_index: 0
+	filename: "welcome"
+	icon: {
+		id: "minecraft:lightning_rod"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "7E4384926106FD1D"
+			x: 0.0d
+			y: 0.0d
+			shape: "gear"
+			size: 1.5d
+			icon: {
+				id: "ftbquests:book"
+			}
+			tasks: [
+				{
+					id: "6C8C25FD65B4D450"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "59770FD59C5E7DAC"
+			x: 2.0d
+			y: -1.5d
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			dependencies: ["7E4384926106FD1D"]
+			tasks: [
+				{
+					id: "5D9584A1CB1D165D"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "218FA50EBF608689"
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["7E4384926106FD1D"]
+			tasks: [
+				{
+					id: "5609F8099565A526"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_tin"
+					}
+				}
+			]
+		}
+		{
+			id: "61A83AA3CE4ABB17"
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["218FA50EBF608689"]
+			tasks: [
+				{
+					id: "439B36DAD22CB3FD"
+					type: "item"
+					item: {
+						count: 1
+						id: "mekanism:ingot_bronze"
+					}
+				}
+			]
+		}
+		{
+			id: "2207B82251AB8FAC"
+			x: 4.0d
+			y: 1.5d
+			icon: {
+				id: "minecraft:redstone"
+			}
+			dependencies: ["7E4384926106FD1D"]
+			tasks: [
+				{
+					id: "3202E922878ECFCF"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "6C5B75A5084C8FB3"
+			x: 2.0d
+			y: 3.0d
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			dependencies: ["7E4384926106FD1D"]
+			tasks: [
+				{
+					id: "312D7652AE3700F7"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			id: "246C012FCD22D1B3"
+			x: 2.0d
+			y: 1.5d
+			dependencies: ["7E4384926106FD1D"]
+			tasks: [
+				{
+					id: "41E04B4E4A7525BB"
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

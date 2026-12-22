@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "immersiveengineering:wall_clinker_brick",
+    "immersive_engineer_decor_controls_tool_reforged:clinker_brick_wall"
+  ]
+}

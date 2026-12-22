@@ -1,0 +1,243 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "immersive"
+	group: ""
+	icon: {
+		id: "immersiveengineering:hammer"
+	}
+	id: "38F95AA8BB0262F1"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3BC738E81C2B6161"
+			tasks: [
+				{
+					id: "38C685219D345A23"
+					item: { count: 1, id: "immersiveengineering:manual" }
+					type: "item"
+				}
+				{
+					id: "043A5D2534D6DCCD"
+					item: { count: 1, id: "immersiveengineering:hammer" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "30B2C33296B346C1"
+			tasks: [{
+				id: "0A1BB1E76D5F81CE"
+				item: { count: 1, id: "immersiveengineering:ingot_aluminum" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3BC738E81C2B6161"]
+			id: "484995BB3F485D0E"
+			tasks: [{
+				id: "13DADFA759878C1C"
+				item: { count: 1, id: "immersiveengineering:cokebrick" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["484995BB3F485D0E"]
+			id: "0CF8E997516D9054"
+			tasks: [{
+				id: "300BE063A103E662"
+				item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["484995BB3F485D0E"]
+			id: "73444138D1755821"
+			tasks: [
+				{
+					id: "29A9D090CD8204C6"
+					item: { count: 1, id: "immersiveengineering:blastbrick" }
+					type: "item"
+				}
+				{
+					id: "0C5077C88ED59154"
+					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0CF8E997516D9054"]
+			id: "04CA8E32F3D8C4A4"
+			tasks: [
+				{
+					id: "702474F5DFC083C7"
+					item: { count: 1, id: "immersiveengineering:windmill" }
+					type: "item"
+				}
+				{
+					id: "7CB10311574020B7"
+					item: { count: 1, id: "immersiveengineering:dynamo" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["04CA8E32F3D8C4A4"]
+			id: "3214B43D962F97F7"
+			tasks: [
+				{
+					id: "4AC93932B7F97007"
+					item: { count: 1, id: "immersiveengineering:connector_lv" }
+					type: "item"
+				}
+				{
+					id: "3E3155E5615F498C"
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper" }
+					type: "item"
+				}
+				{
+					id: "18BCCC98FAE5BB79"
+					item: { count: 1, id: "immersiveengineering:capacitor_lv" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CF8E997516D9054"]
+			id: "2C12EDA539502F36"
+			tasks: [{
+				id: "11FF14CA378D22FE"
+				item: { count: 1, id: "immersiveengineering:workbench" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"73444138D1755821"
+				"2C12EDA539502F36"
+			]
+			id: "4AA674587F979207"
+			tasks: [
+				{
+					id: "3BB3A0FFC1119D0C"
+					item: { count: 1, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "54B8F8F715D86E32"
+					item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2C12EDA539502F36"]
+			id: "53A63285684689D3"
+			tasks: [
+				{
+					id: "3469328239C4984C"
+					item: { count: 1, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+				{
+					id: "5BD4920818BF2F67"
+					item: { count: 1, id: "immersiveengineering:crate" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4AA674587F979207"]
+			icon: {
+				id: "immersiveengineering:crusher"
+			}
+			id: "49DB919354605926"
+			tasks: [{
+				id: "47A87E9CF80B916C"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4AA674587F979207"]
+			icon: {
+				id: "immersiveengineering:metal_press"
+			}
+			id: "296A2AF58FA7C73A"
+			tasks: [{
+				id: "79FAB098BD2D3A72"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4AA674587F979207"]
+			icon: {
+				id: "immersiveengineering:excavator"
+			}
+			id: "13EE776E14B03EC6"
+			optional: true
+			tasks: [{
+				id: "179198A9F3214729"
+				item: { count: 1, id: "immersiveengineering:sample_drill" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["49DB919354605926"]
+			icon: {
+				id: "immersiveengineering:diesel_generator"
+			}
+			id: "4CA2DAE1F2AA2249"
+			optional: true
+			tasks: [{
+				id: "451F66C247A9D33F"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["296A2AF58FA7C73A"]
+			icon: {
+				id: "immersiveengineering:arc_furnace"
+			}
+			id: "0BA88DCB1C0A77FC"
+			optional: true
+			tasks: [{
+				id: "65AD4CFEE7B75EC1"
+				item: { count: 1, id: "immersiveengineering:graphite_electrode" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+	]
+}

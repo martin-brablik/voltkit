@@ -1,0 +1,16 @@
+{
+  "pipe_base_transfer_rate": 10,
+  "pipe_base_capacity": 250,
+  "pipe_extractor_capacity": 1000,
+  "pipe_wooden_requires_engine": true,
+  "pipe_active_extraction": true,
+  "pump_tank_capacity_mb": 16000,
+  "pump_energy_capacity": 1000,
+  "pump_max_energy_input": 150,
+  "pump_energy_per_source": 100,
+  "pump_push_rate_mb": 400,
+  "pump_interval_ticks": 16,
+  "pump_search_radius": 64,
+  "pump_arm_speed": 0.01,
+  "pump_infinite_source_threshold": 9
+}

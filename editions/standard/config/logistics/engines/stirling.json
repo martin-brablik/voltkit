@@ -1,0 +1,5 @@
+{
+  "min_output": 3.0,
+  "max_output": 10.0,
+  "buffer_capacity": 10000
+}

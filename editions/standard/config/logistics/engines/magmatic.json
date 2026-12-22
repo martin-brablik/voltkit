@@ -1,0 +1,6 @@
+{
+  "base_output": 10,
+  "buffer_capacity": 40000,
+  "lava_tank_capacity_mb": 4000,
+  "bucket_burn_ticks": 20000
+}

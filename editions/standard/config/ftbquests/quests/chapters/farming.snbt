@@ -1,0 +1,204 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farming"
+	group: ""
+	icon: {
+		id: "forestry:apiary"
+	}
+	id: "3B3A1CB6E8D829B8"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2462EF4F20CF4AE0"
+			tasks: [{
+				id: "04EC784B87B654A0"
+				item: { count: 1, id: "forestry:scoop" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2462EF4F20CF4AE0"]
+			id: "31C5DE5F7E9CD046"
+			tasks: [{
+				id: "504AA105FF7E6542"
+				item: { count: 1, id: "forestry:apiary" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31C5DE5F7E9CD046"]
+			id: "0A5F751D1B22389F"
+			tasks: [{
+				id: "561CBBB8517D41AF"
+				item: { count: 1, id: "forestry:analyzer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "498F74586A6E21B4"
+			tasks: [{
+				id: "364700E4D832BF2C"
+				item: { count: 1, id: "forestry:apatite" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["498F74586A6E21B4"]
+			id: "479CCAB28A9984B9"
+			tasks: [{
+				id: "5E3F484FE55931D7"
+				item: { count: 1, id: "forestry:carpenter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["479CCAB28A9984B9"]
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "5EE63EF249C6CDB7"
+			tasks: [{
+				id: "45098029B1AF11E7"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "01DFCA69E83F89EC"
+			tasks: [{
+				id: "033340251DE6E90F"
+				item: { count: 1, id: "ic2:crop_stick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "166C8D649A3E0C50"
+			tasks: [
+				{
+					id: "4AC87E6EE457472B"
+					item: { count: 1, id: "farmersdelight:flint_knife" }
+					type: "item"
+				}
+				{
+					id: "5A2E610AF7CDD241"
+					item: { count: 1, id: "farmersdelight:cooking_pot" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["31C5DE5F7E9CD046"]
+			id: "2C3DC14EF0BCCB6B"
+			tasks: [{
+				id: "588FD673C315B636"
+				item: { count: 1, id: "forestry:impregnated_frame" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0A5F751D1B22389F"]
+			id: "7266D51D6195C8D7"
+			optional: true
+			tasks: [{
+				id: "75AE6B0202B7090C"
+				item: { count: 1, id: "forestry:alveary_block" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["479CCAB28A9984B9"]
+			id: "58F3EA989E400CEC"
+			tasks: [
+				{
+					id: "2E80097FE18FAA9E"
+					item: { count: 1, id: "forestry:fermenter" }
+					type: "item"
+				}
+				{
+					id: "66D0F8A2DC8BF683"
+					item: { count: 1, id: "forestry:still" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2462EF4F20CF4AE0"]
+			id: "7F3AAA720151611B"
+			optional: true
+			tasks: [{
+				id: "0E03E2939BD675CC"
+				item: { count: 1, id: "forestry:miner_backpack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["01DFCA69E83F89EC"]
+			id: "40F88CA04F31D76D"
+			optional: true
+			tasks: [{
+				id: "05B50812746E6BAC"
+				item: { count: 1, id: "ic2:crop_harvester" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["166C8D649A3E0C50"]
+			id: "5A4D2AC025BCD4CF"
+			optional: true
+			tasks: [
+				{
+					id: "781800473993791A"
+					item: { count: 1, id: "farmersdelight:stove" }
+					type: "item"
+				}
+				{
+					id: "67988E455C067FEE"
+					item: { count: 1, id: "farmersdelight:skillet" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["166C8D649A3E0C50"]
+			id: "3D148ECBD46A0510"
+			optional: true
+			tasks: [{
+				id: "53954094CAD14B30"
+				item: { count: 1, id: "farmersdelight:rich_soil" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+	]
+}

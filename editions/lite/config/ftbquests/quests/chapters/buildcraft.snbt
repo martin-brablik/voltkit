@@ -1,0 +1,318 @@
+{
+	id: "6EABFCC64F2FEBFB"
+	group: ""
+	order_index: 2
+	filename: "buildcraft"
+	icon: {
+		id: "buildcraftbuilders:quarry"
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "7F13F4BC2DFA67FB"
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{
+					id: "643C15E86890E837"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftcore:wrench"
+					}
+				}
+			]
+		}
+		{
+			id: "2B06C3CCC1811155"
+			x: 1.5d
+			y: 0.0d
+			dependencies: ["7F13F4BC2DFA67FB"]
+			tasks: [
+				{
+					id: "27A690964D224622"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcrafttransport:wood_item"
+					}
+				}
+				{
+					id: "57FD6A5B266AE6D7"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcrafttransport:stone_item"
+					}
+				}
+			]
+		}
+		{
+			id: "518CFB3E65CA5C95"
+			x: 0.0d
+			y: 1.5d
+			tasks: [
+				{
+					id: "2133615B085D334A"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftcore:engine_redstone"
+					}
+				}
+			]
+		}
+		{
+			id: "05849644E073228C"
+			x: 1.5d
+			y: 1.5d
+			dependencies: ["518CFB3E65CA5C95"]
+			tasks: [
+				{
+					id: "2E3AFA08D98CB5D3"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftenergy:engine_stone"
+					}
+				}
+			]
+		}
+		{
+			id: "0F97CC5AF608447C"
+			x: 3.0d
+			y: 0.75d
+			dependencies: ["2B06C3CCC1811155", "05849644E073228C"]
+			tasks: [
+				{
+					id: "2437E38060470424"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftbuilders:quarry"
+					}
+				}
+			]
+		}
+		{
+			id: "5096A3715BF55C89"
+			x: 3.0d
+			y: -0.75d
+			dependencies: ["2B06C3CCC1811155"]
+			tasks: [
+				{
+					id: "1871323E834243E3"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftcore:marker_volume"
+					}
+				}
+			]
+		}
+		{
+			id: "3C39FDA3BF6E51DD"
+			x: 4.5d
+			y: 1.5d
+			dependencies: ["0F97CC5AF608447C"]
+			tasks: [
+				{
+					id: "39542345ED2F8719"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftfactory:pump"
+					}
+				}
+				{
+					id: "58C610B8F4FADCB7"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftfactory:tank"
+					}
+				}
+			]
+		}
+		{
+			id: "18A9DC52229A8DE4"
+			x: 6.0d
+			y: 1.5d
+			dependencies: ["3C39FDA3BF6E51DD"]
+			tasks: [
+				{
+					id: "2D15E4535BAF505B"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftenergy:engine_iron"
+					}
+				}
+			]
+		}
+		{
+			id: "488ADAD011B1ADCF"
+			x: 7.5d
+			y: 1.5d
+			dependencies: ["18A9DC52229A8DE4"]
+			tasks: [
+				{
+					id: "76D178BFAD6C3149"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftfactory:distiller"
+					}
+				}
+				{
+					id: "6B644DC3BC817BD8"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftfactory:heat_exchange"
+					}
+				}
+			]
+		}
+		{
+			id: "2B108578A8FC6CBD"
+			x: 4.5d
+			y: 0.0d
+			dependencies: ["0F97CC5AF608447C"]
+			tasks: [
+				{
+					id: "509A26C8CA9B3E41"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftbuilders:filler"
+					}
+				}
+			]
+		}
+		{
+			id: "0614E278BDEFB57D"
+			x: 1.5d
+			y: -1.5d
+			dependencies: ["2B06C3CCC1811155"]
+			tasks: [
+				{
+					id: "3EFE2F8316B2662F"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcrafttransport:iron_item"
+					}
+				}
+				{
+					id: "31D0B00C18E5828E"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcrafttransport:diamond_item"
+					}
+				}
+			]
+		}
+		{
+			id: "019F4CA1BD06E6AE"
+			x: 0.0d
+			y: 3.0d
+			dependencies: ["518CFB3E65CA5C95"]
+			tasks: [
+				{
+					id: "08057A225FCC014A"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftfactory:mining_well"
+					}
+				}
+			]
+		}
+		{
+			id: "24D5456EAD0FF868"
+			x: 0.0d
+			y: -1.5d
+			dependencies: ["2B06C3CCC1811155"]
+			tasks: [
+				{
+					id: "173938BA023CA85F"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftfactory:autoworkbench_item"
+					}
+				}
+			]
+		}
+		{
+			id: "65D788AA6A631BCE"
+			x: 7.5d
+			y: 0.0d
+			dependencies: ["18A9DC52229A8DE4"]
+			tasks: [
+				{
+					id: "68BDBB26BD48A3E6"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftsilicon:laser"
+					}
+				}
+				{
+					id: "38FA6701AEC7A2AC"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftsilicon:assembly_table"
+					}
+				}
+			]
+		}
+		{
+			id: "70EDF308E823EBDE"
+			x: 9.0d
+			y: 0.0d
+			optional: true
+			dependencies: ["65D788AA6A631BCE"]
+			tasks: [
+				{
+					id: "7B46A44762C7FE0D"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcraftsilicon:plug/gate"
+					}
+				}
+			]
+		}
+		{
+			id: "1D196A068626BB80"
+			x: 1.5d
+			y: 3.0d
+			dependencies: ["518CFB3E65CA5C95"]
+			tasks: [
+				{
+					id: "4C6CA9AE517DB5B4"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcrafttransport:wood_power"
+					}
+				}
+				{
+					id: "542355DDC36138EC"
+					type: "item"
+					item: {
+						count: 1
+						id: "buildcrafttransport:stone_power"
+					}
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+}

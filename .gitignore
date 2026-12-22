@@ -1,0 +1,6 @@
+core/build/
+__pycache__/
+*.pyc
+dist/
+# internal working notes; snapshot still copies them here, but they are not published
+CLAUDE.md

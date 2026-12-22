@@ -1,0 +1,5 @@
+{
+  "output": 10,
+  "generation_interval": 16,
+  "buffer_capacity": 1000
+}

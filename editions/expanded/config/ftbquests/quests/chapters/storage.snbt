@@ -1,0 +1,309 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: ""
+	icon: {
+		id: "ae2:controller"
+	}
+	id: "7FB8BE18E3B2A707"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7ECE19E77A82DA1E"
+			tasks: [{
+				id: "30867E3E436094CB"
+				item: { count: 1, id: "sophisticatedstorage:chest" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "69AE22329B3CE699"
+			tasks: [{
+				id: "5B5115286AE32075"
+				item: { count: 1, id: "irontanks:iron_tank" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7ECE19E77A82DA1E"]
+			id: "6EFE8C6B9498B2FF"
+			tasks: [{
+				id: "1A8F809F09429E7C"
+				item: { count: 1, id: "enderstorage:ender_chest" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6EFE8C6B9498B2FF"]
+			id: "21716414562261BC"
+			tasks: [{
+				id: "23658938686FA2A3"
+				item: { count: 1, id: "logistics:pipe/basic_logistics_pipe" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21716414562261BC"]
+			id: "2E185B6F64DD00FD"
+			tasks: [
+				{
+					id: "659B59295669469F"
+					item: { count: 1, id: "logistics:pipe/provider_logistics_pipe" }
+					type: "item"
+				}
+				{
+					id: "6B5C2AC458F23651"
+					item: { count: 1, id: "logistics:pipe/requester_logistics_pipe" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["21716414562261BC"]
+			id: "4F29CD8857B9ACBF"
+			tasks: [{
+				id: "172D2366EF325B02"
+				item: { count: 1, id: "logistics:pipe/crafting_logistics_pipe" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6EFE8C6B9498B2FF"]
+			id: "1DFBD4834815C8B3"
+			tasks: [{
+				id: "4D00DC565C4585A3"
+				item: { count: 1, id: "ae2:certus_quartz_crystal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["1DFBD4834815C8B3"]
+			id: "2E2A014F466F0870"
+			tasks: [
+				{
+					id: "2CDF4D3A68ADE318"
+					item: { count: 1, id: "ae2:inscriber" }
+					type: "item"
+				}
+				{
+					id: "251D1C6797C9A96A"
+					item: { count: 1, id: "ae2:logic_processor" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2E2A014F466F0870"]
+			id: "633D13A496A6C4ED"
+			tasks: [
+				{
+					id: "40837928D14B2FB4"
+					item: { count: 1, id: "ae2:controller" }
+					type: "item"
+				}
+				{
+					id: "69356E3D9ECBB38B"
+					item: { count: 1, id: "ae2:drive" }
+					type: "item"
+				}
+				{
+					id: "6B8B39782DA298BD"
+					item: { count: 1, id: "ae2:terminal" }
+					type: "item"
+				}
+				{
+					id: "64D30C3B44C43419"
+					item: { count: 1, id: "ae2:item_storage_cell_1k" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["633D13A496A6C4ED"]
+			id: "575D1D43545B23FB"
+			tasks: [
+				{
+					id: "1B308161F85EB36B"
+					item: { count: 1, id: "ae2:pattern_provider" }
+					type: "item"
+				}
+				{
+					id: "545F8DB9770B70FE"
+					item: { count: 1, id: "ae2:molecular_assembler" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7ECE19E77A82DA1E"]
+			id: "1DE9C30B52C46B22"
+			tasks: [{
+				id: "60E8FB7D73325F13"
+				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1DE9C30B52C46B22"]
+			id: "3B4E9152C9C1E609"
+			optional: true
+			tasks: [{
+				id: "01B820379545E905"
+				item: { count: 1, id: "sophisticatedstorage:controller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["21716414562261BC"]
+			id: "63546356D4AD52AC"
+			tasks: [{
+				id: "1FAFE66719333748"
+				item: { count: 1, id: "logistics:pipe/power_junction" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4F29CD8857B9ACBF"]
+			id: "0858524097C4F085"
+			tasks: [
+				{
+					id: "33C17D082F9327EE"
+					item: { count: 1, id: "logistics:pipe/chassis_logistics_pipe_mk1" }
+					type: "item"
+				}
+				{
+					id: "4ACCCDBB8DC75559"
+					item: { count: 1, id: "logistics:pipe/item_sink_module" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["633D13A496A6C4ED"]
+			id: "662A7037FFF11F69"
+			tasks: [
+				{
+					id: "02E45570A91FABE7"
+					item: { count: 1, id: "ae2:import_bus" }
+					type: "item"
+				}
+				{
+					id: "2A971A18048123C0"
+					item: { count: 1, id: "ae2:export_bus" }
+					type: "item"
+				}
+				{
+					id: "7A836CAF4673C451"
+					item: { count: 1, id: "ae2:storage_bus" }
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["575D1D43545B23FB"]
+			id: "0F1BDCA609D1BA74"
+			tasks: [
+				{
+					id: "110D4A22EFE4DCF7"
+					item: { count: 1, id: "ae2:crafting_unit" }
+					type: "item"
+				}
+				{
+					id: "4F7F06519C804318"
+					item: { count: 1, id: "ae2:1k_crafting_storage" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["633D13A496A6C4ED"]
+			id: "6A8E4EB5E90603FC"
+			optional: true
+			tasks: [{
+				id: "016FA433BFF9D278"
+				item: { count: 1, id: "ae2:item_storage_cell_64k" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["633D13A496A6C4ED"]
+			id: "62B59607DDEB65BC"
+			optional: true
+			tasks: [
+				{
+					id: "79CFAF6488496F14"
+					item: { count: 1, id: "ae2:wireless_access_point" }
+					type: "item"
+				}
+				{
+					id: "7E7F4CEE26ECF57C"
+					item: { count: 1, id: "ae2:wireless_terminal" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["662A7037FFF11F69"]
+			id: "5A1E05B3507C5884"
+			optional: true
+			tasks: [{
+				id: "23F0241FF3C7CAD6"
+				item: { count: 1, id: "ae2:me_p2p_tunnel" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["5A1E05B3507C5884"]
+			id: "233B3B6DC5FE65D6"
+			optional: true
+			tasks: [{
+				id: "6698AAEF6732D939"
+				item: { count: 1, id: "ae2:spatial_io_port" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.75d
+		}
+	]
+}

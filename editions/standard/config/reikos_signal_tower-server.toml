@@ -1,0 +1,177 @@
+#Reach, in blocks, of a transmitter at or below sea level.
+# Default: 32
+# Range: 0 ~ 1000000
+baseReach = 32
+#Extra reach, in blocks, for every block the transmitter sits above sea level.
+#Example with the defaults: a transmitter at Y=100 in the Overworld (37 above sea level)
+#reaches 32 + 37 x 8 = 328 blocks.
+# Default: 8
+# Range: 0 ~ 100000
+reachPerBlockOfHeight = 8
+#Upper limit on any transmitter's reach, in blocks. 0 means no limit.
+# Default: 0
+# Range: 0 ~ 30000000
+maxReach = 0
+#Reach, in blocks, of a Compact Radio Transmitter. It's the same at any height (still capped by maxReach).
+# Default: 16
+# Range: 1 ~ 1000000
+compactTransmitterReach = 16
+#How many times its normal reach a transmitter, repeater or converter with an Iron Antenna reaches
+#(still capped by maxReach).
+# Default: 1.5
+# Range: 1.0 ~ 100.0
+ironAntennaReach = 1.5
+#The same for a Gold Antenna.
+# Default: 2.0
+# Range: 1.0 ~ 100.0
+goldAntennaReach = 2.0
+#The same for a Diamond Antenna.
+# Default: 3.0
+# Range: 1.0 ~ 100.0
+diamondAntennaReach = 3.0
+#The same for a Netherite Antenna.
+# Default: 4.0
+# Range: 1.0 ~ 100.0
+netheriteAntennaReach = 4.0
+#How much shorter, in percent, the reach of transmitters, repeaters, converters and jammers is while
+#it rains or snows where they stand (towers in deserts, savannas and badlands, where it never rains,
+#aren't affected). 0 means rain doesn't matter.
+# Default: 15
+# Range: 0 ~ 90
+rainReachLoss = 15
+#The same during a thunderstorm.
+# Default: 30
+# Range: 0 ~ 90
+thunderReachLoss = 30
+#Hills and other ground between a tower and whatever hears it weaken the signal: every this many
+#blocks of solid ground (or liquid) the straight line from the tower's top runs through take 1 off
+#its strength (15 x this many block it completely). Leaves, caves and roofs above the line don't count;
+#nor do the first and last 8 blocks, so the building around a receiver doesn't. Only loaded chunks
+#count. 0 means terrain doesn't matter.
+# Default: 8
+# Range: 0 ~ 100000
+terrainBlocksPerStrength = 8
+#Receivers (and repeaters, converters, pagers, meters and scanners) standing higher than a tower hear it
+#from farther: as far as this percent of what a transmitter at the receiver's height would reach
+#(if that's more than the tower's own reach). Compact transmitters and motion sensors keep their
+#short reach. 0 means a receiver's height doesn't matter.
+# Default: 100
+# Range: 0 ~ 1000
+receiverHeightPercent = 100
+#How often, on average, lightning strikes a tower 64 blocks above sea level while a thunderstorm
+#rages where it stands, in strikes per hour (a tower half as high, half as often). Only towers open
+#to the sky can be hit. A Lightning Rod within 2 blocks of the tower's top takes the hit instead.
+#Bolts that land on a tower some other way (vanilla lightning, a channeling trident, /summon) count
+#too. 0 means lightning never picks towers.
+# Default: 6.0
+# Range: 0.0 ~ 3600.0
+lightningStrikesPerHour = 6.0
+#How long, in seconds, a tower struck by lightning stays quiet (sends, relays and jams nothing).
+# Default: 5
+# Range: 1 ~ 600
+lightningOutageSeconds = 5
+#Signals fade toward the edge of a tower's reach: full strength up to this percent of the way out,
+#then weaker the farther out (see signalFadeAtEdge). Repeaters and converters hear the signal unfaded
+#and send it on at full strength. Compact transmitters, motion sensors and remote presses don't fade.
+#100 means signals don't fade.
+# Default: 50
+# Range: 0 ~ 100
+signalFadeStartPercent = 50
+#How much of a full-strength (15) signal is lost at the very edge of reach: 14 leaves 1. Weaker
+#signals lose the same share. Inside reach a signal never fades below 1. 0 means no fade.
+# Default: 14
+# Range: 0 ~ 15
+signalFadeAtEdge = 14
+#How many times its normal reach a tower with a Dish Antenna reaches in the direction it's aimed
+#(still capped by maxReach). Elsewhere it reaches as far as without an antenna.
+# Default: 3.0
+# Range: 1.0 ~ 100.0
+dishReachMultiplier = 3.0
+#How wide a Dish Antenna's beam is: this many degrees either side of where it's aimed.
+# Default: 15
+# Range: 1 ~ 90
+dishConeDegrees = 15
+#Power cost: full-size transmitters (plain, timer, recorder), repeaters, converters and jammers use
+#charge from a Radio Battery next to them (or next to a mast in their column) while they send; with
+#none, or only empty ones, they go quiet. Compact transmitters, motion sensors, keypads and remotes
+#are free. False: towers send for nothing, as before.
+towersNeedPower = true
+#How much charge a tower uses each second it sends, for every 64 blocks of its reach (with its
+#antenna; a Dish Antenna counts as none). A transmitter reaching 56 blocks uses 0.875 a second.
+# Default: 1.0
+# Range: 0.0 ~ 10000.0
+chargePerSecondPer64Blocks = 1.0
+#How much charge a Radio Battery holds.
+# Default: 100000
+# Range: 100 ~ 1000000000
+batteryCapacity = 100000
+#How much charge one Redstone Dust puts in a Radio Battery (a Block of Redstone gives nine times as much).
+# Default: 1000
+# Range: 1 ~ 10000000
+chargePerRedstone = 1000
+#How much energy (FE, from other mods' cables and generators) makes one charge in a Radio Battery.
+# Default: 10
+# Range: 1 ~ 1000000
+fePerCharge = 10
+#How much charge a Solar Panel puts in the Radio Battery under it each second in full sun (noon, clear
+#sky, nothing over it). Less in rain or thunder and early or late in the day; none at night.
+# Default: 3.0
+# Range: 0.0 ~ 100000.0
+solarChargePerSecond = 3.0
+#How far a Radio Jammer reaches, in percent of what a transmitter at the same height
+#(with the same antenna) would.
+# Default: 50
+# Range: 1 ~ 1000
+jammerReachPercent = 50
+#If true, every Radio Transmitter and Radio Repeater within a Remote Control's reach relays
+#its presses: the signal goes out again from the tower with the tower's reach.
+#Works on any frequency. If false, a remote only reaches as far as its own reach
+#(repeaters on the press's own frequency still pass it on).
+towersRelayRemotes = true
+#How many frequencies each player may make private in the Frequency Tuner's screen.
+#On a private frequency only its owner and their friends can send (remotes, transmitters,
+#repeaters and converters) or rename it. 0 means players can't make frequencies private.
+#Server operators can always make any private frequency public again.
+# Default: 32
+# Range: 0 ~ 100000
+privateFrequenciesPerPlayer = 32
+#With Reiko's Weather: if true, a tornado, hurricane or derecho can blow a tall tower down (it goes
+#quiet until someone repairs it with an Iron Ingot), unless enough Guy Wire Anchors brace it, and
+#an ice storm ices up antennas (less reach until it thaws). Without Reiko's Weather nothing happens.
+stormDamage = true
+#How many masts a tower needs under its top before storms can blow it down (shorter ones stand).
+# Default: 4
+# Range: 0 ~ 4096
+stormDamageMinMasts = 4
+#How many Guy Wire Anchors must brace a tower's mast for storms not to blow it down.
+# Default: 3
+# Range: 1 ~ 64
+guyWiresToBrace = 3
+#While a hurricane or derecho blows over a tall, unbraced tower: the chance, every 2 seconds, that it
+#blows down. A tornado touching it always does.
+# Default: 10
+# Range: 0 ~ 100
+stormDamageChancePercent = 10
+#How much reach a tower's iced-up antenna loses after an ice storm, in percent (on top of the weather's).
+# Default: 30
+# Range: 0 ~ 100
+iceReachLossPercent = 30
+#How long the ice takes to thaw once the ice storm has moved on, counting only time above freezing
+#where the tower's top is.
+# Default: 120
+# Range: 0 ~ 86400
+iceThawSeconds = 120
+#Old radio towers generate in new chunks: a hut with a mast, a transmitter on top and a chest of
+#parts, some still on the air on a random frequency (v0.55.0). Chunks already made keep what they have.
+worldTowers = true
+#Masts can be climbed like ladders: walk into one to go up, let go to slide down, sneak to hold still (v0.55.0).
+climbableMasts = true
+#How often a village (plains, desert, savanna, snowy, taiga) builds a radio shack: a Radio Telegraph
+#and a short tower on the air on its own frequency (v0.57.0). Its weight among the village's houses
+#(a library is 5, a cartographer 1); 0 for none. Read when the world starts; only new villages get them.
+# Default: 3
+# Range: 0 ~ 50
+villageRadioShacks = 0
+#A village radio station warns of a raid (v0.58.0): while one is on within 96 blocks it sends 15,
+#and it telegraphs on its frequency when the raid starts, at each wave and when it ends.
+raidAlerts = true

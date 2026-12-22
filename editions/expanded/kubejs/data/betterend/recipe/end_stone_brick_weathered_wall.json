@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "betterend:end_stone_brick_weathered"
+    }
+  },
+  "result": {
+    "count": 6,
+    "id": "betterend:end_stone_brick_weathered_wall"
+  }
+}

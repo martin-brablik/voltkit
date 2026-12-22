@@ -1,0 +1,125 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "exploration"
+	group: ""
+	icon: {
+		id: "explorerscompass:explorerscompass"
+	}
+	id: "388AD31B5C043831"
+	images: [ ]
+	order_index: 15
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7FD7FDEC644F2353"
+			tasks: [
+				{
+					id: "5EF97E03FE403E5C"
+					item: { count: 1, id: "naturescompass:naturescompass" }
+					type: "item"
+				}
+				{
+					id: "0A2957249A890EDF"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FD7FDEC644F2353"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "62FAC62DA334A75D"
+			tasks: [{
+				id: "7B5A1E4EAE732278"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7FD7FDEC644F2353"]
+			id: "556D8E5F67AB8D41"
+			tasks: [{
+				id: "5A4398B7717677EC"
+				item: { count: 1, id: "tropicraft:drink_mixer" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["556D8E5F67AB8D41"]
+			id: "38DF27E03FDB9C1C"
+			optional: true
+			tasks: [
+				{
+					id: "1E7383781ADA3CFC"
+					item: { count: 1, id: "tropicraft:azurite_gem" }
+					type: "item"
+				}
+				{
+					id: "1FC9992A6C7CE3B3"
+					item: { count: 1, id: "tropicraft:eudialyte_gem" }
+					type: "item"
+				}
+				{
+					id: "71976D2450F7EDA2"
+					item: { count: 1, id: "tropicraft:zircon_gem" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FD7FDEC644F2353"]
+			icon: {
+				id: "minecraft:crimson_nylium"
+			}
+			id: "4A33A4F4E76CEFA0"
+			tasks: [{
+				id: "43E0B35693109E33"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7FD7FDEC644F2353"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "73AC6F97545E5568"
+			tasks: [{
+				id: "405167557EB6D4C0"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["73AC6F97545E5568"]
+			id: "5E355E583402865B"
+			optional: true
+			tasks: [
+				{
+					id: "00DA0E4CC8A64FBC"
+					item: { count: 1, id: "betterend:end_stone_smelter" }
+					type: "item"
+				}
+				{
+					id: "37F03288301BD054"
+					item: { count: 1, id: "betterend:terminite_ingot" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+	]
+}
