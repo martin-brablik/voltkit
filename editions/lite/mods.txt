@@ -82,7 +82,7 @@ sound-physics-remastered-neoforge-1.21.1-1.5.2.jar
 supermartijn642configlib-1.1.8-neoforge-mc1.21.jar
 supplementaries-1.21.1-4.1.4-neoforge.jar
 treeharvester-1.21.1-11.1.jar
-voltkit-core-1.5.4.jar
+voltkit-core-1.5.6.jar
 weatherglass-0.6.2-1.21.1-neoforge.jar
 xaerominimap-neoforge-1.21.1-26.6.0.jar
 xaeroworldmap-neoforge-1.21.1-1.47.0.jar

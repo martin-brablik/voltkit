@@ -4,7 +4,7 @@ license = "All Rights Reserved"
 
 [[mods]]
 modId = "voltkit"
-version = "1.5.4"
+version = "1.5.6"
 displayName = "Voltkit Core"
 authors = "Voltkit"
 description = '''
@@ -16,6 +16,7 @@ Connects Logistics pipes with BuildCraft pipes and machines in both directions.
 Fixes Logistics Suppliers seeing endless room, ordering one free slot for several items and re-ordering refused deliveries.
 Keeps Continuity away from FramedBlocks models (fixes broken double blocks in JEI).
 Fixes the BuildCraft Pipe Pulsar item turning invisible after a game start.
+Stops Distant Horizons from freezing the world while it generates far villages and oil springs.
 With BuildCraft's FE conversion on (Voltkit Lite), wooden kinesis pipes also take FE and Jade shows BuildCraft energy in FE.
 '''
 

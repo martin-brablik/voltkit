@@ -7,13 +7,14 @@ import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;
 
-/** Applies the IC2 / Logistics / Continuity / BuildCraft / BuildCraft-Jade mixins only when those mods are installed (editions differ). */
+/** Applies the IC2 / Logistics / Continuity / BuildCraft / BuildCraft-Jade / Distant Horizons mixins only when those mods are installed (editions differ). */
 public final class VoltkitMixinPlugin implements IMixinConfigPlugin {
     private boolean ic2Present;
     private boolean logisticsPresent;
     private boolean continuityPresent;
     private boolean buildcraftJadePresent;
     private boolean buildcraftPresent;
+    private boolean distantHorizonsPresent;
 
     @Override
     public void onLoad(String mixinPackage) {
@@ -21,6 +22,7 @@ public final class VoltkitMixinPlugin implements IMixinConfigPlugin {
         logisticsPresent = LoadingModList.get().getModFileById("logistics") != null;
         continuityPresent = LoadingModList.get().getModFileById("continuity") != null;
         buildcraftPresent = LoadingModList.get().getModFileById("buildcraftlib") != null;
+        distantHorizonsPresent = LoadingModList.get().getModFileById("distanthorizons") != null;
         buildcraftJadePresent = LoadingModList.get().getModFileById("buildcraftlib") != null
                 && LoadingModList.get().getModFileById("jade") != null;
     }
@@ -46,6 +48,12 @@ public final class VoltkitMixinPlugin implements IMixinConfigPlugin {
         }
         if (mixinClassName.contains(".buildcraft.")) {
             return buildcraftPresent;
+        }
+        if (mixinClassName.contains(".distanthorizons.")) {
+            return distantHorizonsPresent;
+        }
+        if (mixinClassName.contains(".buildcraftdh.")) {
+            return buildcraftPresent && distantHorizonsPresent;
         }
         return true;
     }

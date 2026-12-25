@@ -10,9 +10,9 @@ Voltkit brings the feel of classic tech packs such as Tekkit Classic and Tekkit 
 
 | | Edition | What it is | Download |
 |---|---|---|---|
-| <img src="editions/lite/config/fancymenu/assets/voltkit_icon_48.png" alt=""> | **Lite** | A lighter pack with one energy system and simpler machines | [1.0.0](../../releases/tag/lite-1.0.0) |
-| <img src="editions/standard/config/fancymenu/assets/voltkit_icon_48.png" alt=""> | **Standard** | The main Voltkit experience, recommended for most players | [1.0.0](../../releases/tag/standard-1.0.0) |
-| <img src="editions/expanded/config/fancymenu/assets/voltkit_icon_48.png" alt=""> | **Expanded** | Standard with more industry, transport, dimensions, farming and building | [1.0.0](../../releases/tag/expanded-1.0.0) |
+| <img src="editions/lite/config/fancymenu/assets/voltkit_icon_48.png" alt=""> | **Lite** | A lighter pack with one energy system and simpler machines | [1.0.1](../../releases/tag/lite-1.0.1) |
+| <img src="editions/standard/config/fancymenu/assets/voltkit_icon_48.png" alt=""> | **Standard** | The main Voltkit experience, recommended for most players | [1.0.1](../../releases/tag/standard-1.0.1) |
+| <img src="editions/expanded/config/fancymenu/assets/voltkit_icon_48.png" alt=""> | **Expanded** | Standard with more industry, transport, dimensions, farming and building | [1.0.1](../../releases/tag/expanded-1.0.1) |
 
 ## Why play it
 

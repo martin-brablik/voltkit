@@ -19,7 +19,10 @@
     "logistics.NetworkControllerAccessor",
     "logistics.PipeNetworkAccessor",
     "buildcraftjade.BuildCraftJadeEnergyMixin",
-    "buildcraftjade.BuildCraftJadeUnitMixin"
+    "buildcraftjade.BuildCraftJadeUnitMixin",
+    "distanthorizons.CatLodStructureCheckMixin",
+    "distanthorizons.StructureTemplateLodEntitiesMixin",
+    "buildcraftdh.OilSpringLodMixin"
   ],
   "client": [
     "continuity.ContinuitySkipFramedBlocksMixin",

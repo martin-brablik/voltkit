@@ -31,7 +31,7 @@ PY
 )"
 
 # optional compile-only dependency for compat code
-for j in "$INSTANCE"/mods/BuildCraft-Community-Edition-*.jar "$INSTANCE"/mods/logistics-*.jar "$INSTANCE"/mods/Jade-*.jar "$INSTANCE"/mods/ic2-neoforge-*.jar; do CP="$CP:$j"; done
+for j in "$INSTANCE"/mods/BuildCraft-Community-Edition-*.jar "$INSTANCE"/mods/logistics-*.jar "$INSTANCE"/mods/Jade-*.jar "$INSTANCE"/mods/ic2-neoforge-*.jar "$INSTANCE"/mods/DistantHorizons-*.jar; do CP="$CP:$j"; done
 
 rm -rf build && mkdir -p build/classes
 javac --release 21 -nowarn -proc:none -cp "$CP" -d build/classes $(find src/main/java -name '*.java')
