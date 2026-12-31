@@ -7,6 +7,7 @@
 #   ./voltkit.sh restore  <edition>     copies editions/<edition>/ back into the instance (after a git checkout)
 #   ./voltkit.sh package [edition...]   release zip from the instance -> dist/Voltkit-<Edition>-<date>.zip
 #   ./voltkit.sh export <version> [edition...]  zip to import into a launcher -> dist/Voltkit-<Edition>-<version>.zip
+#   ./voltkit.sh technic <version> [edition...] zip for the Technic Launcher -> dist/Voltkit-<Edition>-<version>-technic.zip
 #
 # Editions: lite, standard, expanded (no edition given = all three). The ATLauncher instances stay the
 # place where the pack is played and edited in game; core/ and tools/ are edited only here.
@@ -115,6 +116,14 @@ cmd_export() {
     done
 }
 
+cmd_technic() {
+    [ $# -ge 1 ] || { echo "technic needs a version, e.g. technic 1.0.0 standard" >&2; exit 1; }
+    local version="$1"; shift
+    for e in $(editions "$@"); do
+        python3 -I "$REPO/release/technic_pack.py" "$e" "$(instance "$e")" "$REPO/dist/Voltkit-${e^}-$version-technic.zip"
+    done
+}
+
 case "${1:-}" in
     build) shift; cmd_build "$@" ;;
     deploy) shift; cmd_deploy "$@" ;;
@@ -122,5 +131,6 @@ case "${1:-}" in
     restore) shift; cmd_restore "$@" ;;
     package) shift; cmd_package "$@" ;;
     export) shift; cmd_export "$@" ;;
-    *) sed -n '2,12p' "$0"; exit 1 ;;
+    technic) shift; cmd_technic "$@" ;;
+    *) sed -n '2,13p' "$0"; exit 1 ;;
 esac
