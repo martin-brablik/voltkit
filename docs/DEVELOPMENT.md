@@ -5,7 +5,7 @@ One repository for all editions of the Voltkit modpack (NeoForge 1.21.1).
 | Folder | Content | Where it is edited |
 |---|---|---|
 | `core/` | Voltkit Core: the mod's source and `build.sh` | only here |
-| `tools/` | shared generators and fixes (branding, recipe dedup, Logistics, IC2 loot, IC2 EMC, keybinds) | only here |
+| `tools/` | shared generators and fixes (branding, recipe dedup, Logistics, IC2 loot, IC2 and Chipped EMC, Chipped microblocks, keybinds) | only here |
 | `release/` | `package.py` (full release zip), `launcher_pack.py` (pack for launchers) and `modrinth/<edition>/`: texts and images for a project page (`summary.txt`, and for Standard also `description.md`, `icon.png`, `banner.png`) | only here |
 | `editions/<edition>/` | edition files: `config/`, `kubejs/`, `defaultconfigs/`, the edition's own `tools/`, `options.txt`, shaderpack settings and `mods.txt` (list of jars) | in the ATLauncher instance, saved here |
 

@@ -28,7 +28,7 @@ instance() {
 shared_tools() {
     case "$1" in
         lite) echo "gen_branding.py gen_logistics_scripts.py gen_loot_tags.py gen_raw_ore_processing.py gen_recipe_dedup.py" ;;
-        standard | expanded) echo "fix_ic2_ore_loot.py fix_keybinds.py gen_branding.py gen_ic2_emc.py gen_logistics_scripts.py gen_loot_tags.py gen_raw_ore_processing.py gen_recipe_dedup.py" ;;
+        standard | expanded) echo "fix_ic2_ore_loot.py fix_keybinds.py gen_branding.py gen_chipped_emc.py gen_ic2_emc.py gen_logistics_scripts.py gen_loot_tags.py gen_micromaterials.py gen_raw_ore_processing.py gen_recipe_dedup.py" ;;
     esac
 }
 
